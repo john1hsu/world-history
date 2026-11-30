@@ -1,0 +1,446 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 14,
+  "date": "2026-11-29",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Spain's conservatives won, and with Vox they commanded the chamber.",
+      "prose": "The conservative Popular Party won Spain's general election and, together with the far-right Vox, secured a majority in the 350-seat parliament, according to near-complete results.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Spain's Popular Party wins election, secures majority with far-right Vox",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+        },
+        {
+          "title": "Sánchez concedes defeat as Spain poised for change of government",
+          "publisher": "dpa via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/nchez-concedes-defeat-spain-poised-000330432.html"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Sanchez conceded, and called it a night that was sad for the country.",
+      "prose": "Prime Minister Pedro Sánchez conceded defeat, calling it a sad night for the country, and said his Socialists would return to government sooner than expected.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Spain's Popular Party wins election, secures majority with far-right Vox",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+        },
+        {
+          "title": "Sánchez concedes defeat as Spain poised for change of government",
+          "publisher": "dpa via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/nchez-concedes-defeat-spain-poised-000330432.html"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Russian attacks in Ukraine killed at least three, officials reported.",
+      "prose": "Russian attacks killed at least three people in Ukraine, including in the Odesa region, Zaporizhzhia and Kremenchuk, Ukrainian officials said.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+        },
+        {
+          "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
+          "publisher": "Associated Press via Click2Houston",
+          "url": "https://www.click2houston.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "More than a thousand drones were shot down again, said the Russians.",
+      "prose": "Russia's Defence Ministry said its air defences had downed 1,017 Ukrainian drones overnight, the second night in a row it reported more than 1,000.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+        },
+        {
+          "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
+          "publisher": "Associated Press via Click2Houston",
+          "url": "https://www.click2houston.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Twenty were held when protesters clashed with police in Tirana.",
+      "prose": "Anti-government protesters demanding Prime Minister Edi Rama's resignation clashed with police in Tirana for a second day, and police said 20 people were detained.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
+          "publisher": "Africanews",
+          "url": "https://www.africanews.com/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation/"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Switzerland's voters loosened the rules on the export of weapons.",
+      "prose": "Swiss voters approved, with 54.3 percent in favour, a reform loosening arms export rules that allows sales to 36 Western countries even when they are in armed conflict.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Swiss voters agree to loosen arms export rules",
+          "publisher": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
+        },
+        {
+          "title": "November 29 votes: results from across Switzerland",
+          "publisher": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/votes/november-29-2026-votes-the-results-from-across-switzerland/92368582"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Voters there also rejected a rise in taxes for pensions.",
+      "prose": "Swiss voters also rejected, with 55.2 percent against, an increase in value-added tax to fund a 13th monthly pension payment.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Swiss voters agree to loosen arms export rules",
+          "publisher": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
+        },
+        {
+          "title": "November 29 votes: results from across Switzerland",
+          "publisher": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/votes/november-29-2026-votes-the-results-from-across-switzerland/92368582"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Leo, the Pope, called Advent a season for keeping a vigil.",
+      "prose": "Pope Leo XIV, in his Angelus address on the first Sunday of Advent, described the season as a time of watchfulness, and later celebrated Mass at the Rome parish of Saint Charles of Sezze.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Full text: Pope Leo XIV's Angelus address given November 29, 2026",
+          "publisher": "OSV News",
+          "url": "https://www.osvnews.com/full-text-pope-leo-xivs-angelus-address-given-november-29-2026/"
+        },
+        {
+          "title": "Pope Leo invites Rome parish to keep watch by caring for one another",
+          "publisher": "Vatican News",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-rome-parish-visit-saint-charles-sezze.html"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Israel cleared a force to disarm Hamas, in a first phase.",
+      "prose": "Israel's security cabinet approved the entry into Gaza of an initial pilot of the International Stabilization Force, with the single defined mission of disarming Hamas, the foreign ministry said.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Israel approves limited International Stabilization Force mission to enter Gaza",
+          "publisher": "Reuters via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza"
+        },
+        {
+          "title": "Israel's Security Cabinet approves International Stabilization Force to enter Gaza, disarm Hamas",
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/article-916523"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "War could end tomorrow if Houthis accepted the roadmap.",
+      "prose": "Turki al-Maliki, spokesman for the Saudi-led coalition in Yemen, told Reuters the war could end tomorrow if the Houthis accepted the UN-backed roadmap with the Yemeni government.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "'War can end tomorrow': Saudi-led coalition urges Houthis to join UN plan",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
+        },
+        {
+          "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says (live updates)",
+          "publisher": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-29-2026"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "OPEC and allies postponed a decision on targets for output.",
+      "prose": "OPEC+ members including Saudi Arabia and Russia postponed a decision on the production capacity baselines meant to set 2027 output targets, saying they would decide by June 2027, after Iraq disputed its assessment.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "OPEC+ puts off contentious production capacity decision",
+          "publisher": "AFP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/opec-puts-off-contentious-production-162851638.html"
+        },
+        {
+          "title": "OPEC+ agrees to delay oil capacity assessment",
+          "publisher": "Reuters via BOE Report",
+          "url": "https://boereport.com/2026/11/29/opec-agrees-to-delay-oil-capacity-assessment/"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Thirty-four are dead from the blaze of a tanker in Giza.",
+      "prose": "The death toll from Wednesday's fuel tanker fire on the Ring Road in Al-Warraq, in Giza near Cairo, rose to 34 after another injured person died in hospital, Egypt's Health Ministry spokesman Hossam Abdel Ghaffar said.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Death Toll in Al-Warraq Fuel Tanker Fire Rises to 34, Health Ministry Says",
+          "publisher": "SEE News",
+          "url": "https://see.news/death-toll-in-al-warraq-fuel-tanker-fire-rises-to-34-health-ministry-says"
+        },
+        {
+          "title": "Death toll rises to 32 in Egypt's fuel tanker fire",
+          "publisher": "Xinhua",
+          "url": "https://english.news.cn/20261129/a4e778529672484895030b09babee661/c.html"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Deaths from Ebola have topped six thousand, the worst in the Congo.",
+      "prose": "Deaths in the Democratic Republic of the Congo's Ebola outbreak, the country's deadliest on record, passed 6,000, with government data showing 6,025 deaths and 12,254 confirmed infections.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Ebola deaths surpass 6,000 in DR Congo's worst outbreak",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Over seventy people were killed by the airstrikes in Myanmar.",
+      "prose": "Military airstrikes on Thursday and Saturday killed more than 70 people, including children, in Myanmar's Shan and Rakhine states and Magway region, opposition groups and local officials said, while the military says it attacks only legitimate targets.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Myanmar air raids kill at least 70 civilians, including children",
+          "publisher": "Associated Press via Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children"
+        },
+        {
+          "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Clashes killed two before the avowed return of Hasina.",
+      "prose": "At least two people were killed in political clashes in Bangladesh, officials and police said, as tensions rose ahead of former Prime Minister Sheikh Hasina's vowed return from exile in December.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Two killed in Bangladesh violence amid tensions over Hasina's return plan",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan"
+        },
+        {
+          "title": "Two killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+          "publisher": "AFP via Dawn",
+          "url": "https://www.dawn.com/news/2047883/two-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return"
+        },
+        {
+          "title": "One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+          "publisher": "AFP via The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/one-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasina039s-avowed-return"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Eleven miners were killed in Pakistan's Kohlu by gunmen.",
+      "prose": "Gunmen killed 11 coal miners in Kohlu district in Pakistan's Balochistan province, police said, and Prime Minister Shehbaz Sharif condemned the attack.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "11 coal miners killed after being abducted in Kohlu district: police",
+          "publisher": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2642998/11-coal-miners-killed-after-being-abducted-in-kohlu-district-police"
+        },
+        {
+          "title": "11 laborers killed in armed attack in SW Pakistan",
+          "publisher": "Xinhua",
+          "url": "https://english.news.cn/20261129/a0b73e580cc9491a9eb3d3d2b7936e9f/c.html"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Kim and Xi were said to be weighing a summit in China.",
+      "prose": "North Korean leader Kim Jong-un and Chinese President Xi Jinping were weighing a summit in China in early December, Japan's Kyodo News reported, citing diplomatic sources.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Kim considers early December China trip for Xi summit",
+          "publisher": "Aju Press",
+          "url": "https://www.ajupress.com/view/20261129094242124"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Wilson began on her work, while Labor was seeking a leader.",
+      "prose": "Victoria's premier-elect, Jess Wilson, began work after the Coalition's election win, while Labor, whose leader Ben Carroll lost his seat, had to choose a new leader.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "Victorian election results: Jess Wilson begins work as count casts uncertainty over Labor opposition",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-11-29/vic-election-results-jess-wilson-liberal-victory-one-nation/107438988"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Napat of Vanuatu began a visit to Hanoi.",
+      "prose": "Vanuatu Prime Minister Jotham Napat began an official visit to Vietnam, running until 4 December, with talks planned in Hanoi on fisheries, agriculture and trade.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "Vanuatu PM's Vietnam visit targets fisheries, agriculture and trade cooperation (PACNEWS TWO, 30 November 2026)",
+          "publisher": "PACNEWS via Islands Business",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-sports-30-november-2026-2/"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Ecuador voted for mayors while floods were disrupting the polling.",
+      "prose": "Ecuador held local elections for mayors and prefects as El Niño flooding disrupted the vote, with polling stations moved in five provinces, and early counts put Quito mayor Pabel Muñoz on course for re-election.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Elecciones 2026 en Ecuador dibujan un nuevo mapa del poder territorial",
+          "publisher": "El Comercio",
+          "url": "https://www.elcomercio.com/elecciones/elecciones-2026-ecuador-mapa-poder-territorial/"
+        },
+        {
+          "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño fuels downpours",
+          "publisher": "Associated Press via The Weather Channel",
+          "url": "https://weather.com/2026/11/29/news/weather/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-fuels-downpours"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Rivers in Ecuador and Peru overflowed in the downpours.",
+      "prose": "Rivers overflowed across northern Peru and coastal Ecuador in downpours fuelled by a powerful El Niño, and Ecuador's risk management agency said at least 34 people had died there since late August.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño fuels downpours",
+          "publisher": "Associated Press via The Weather Channel",
+          "url": "https://weather.com/2026/11/29/news/weather/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-fuels-downpours"
+        },
+        {
+          "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+          "publisher": "Associated Press via Arab News",
+          "url": "https://www.arabnews.com/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-ni%C3%B1o-drenches-the-region-3014433"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Forecasters warned Los Angeles of life-threatening flooding.",
+      "prose": "The US Weather Prediction Center put much of Los Angeles and Ventura counties under a high risk of excessive rainfall for Tuesday, and forecasters warned of possible life-threatening flooding.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "SoCal Faces 'Life-Threatening' Floods After King Tides, Quake, Aftershocks",
+          "publisher": "Newsweek",
+          "url": "https://www.newsweek.com/socal-faces-life-threatening-floods-after-king-tides-quake-aftershocks-12777547"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Victory went to the champion in Qatar, Antonelli.",
+      "prose": "World champion Kimi Antonelli of Mercedes won the Qatar Grand Prix at Lusail by 31.4 seconds, his 10th win of the season.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell's hopes",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes"
+        },
+        {
+          "title": "Antonelli wins Qatar Grand Prix as car damage denies Mercedes team mate Russell a shot at victory",
+          "publisher": "Formula 1",
+          "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Russell, from pole, was slowed by debris, and he finished in second.",
+      "prose": "His Mercedes teammate George Russell, who started from pole, finished second after debris lodged under his car and slowed a pit stop, with Oscar Piastri third.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Qatar GP: Kimi Antonelli wins after George Russell slowed by debris and damage on Mercedes car in Lusail race",
+          "publisher": "Sky Sports",
+          "url": "https://www.skysports.com/f1/news/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race"
+        },
+        {
+          "title": "Antonelli wins Qatar Grand Prix as car damage denies Mercedes team mate Russell a shot at victory",
+          "publisher": "Formula 1",
+          "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Oliveira, who headed the Senate, has died in Brasilia.",
+      "prose": "Eunício Oliveira, a former president of Brazil's Senate and Congress, died in Brasília aged 74, and Senate President Davi Alcolumbre announced three days of mourning in the Senate.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Davi lamenta morte de Eunício e anuncia três dias de luto no Senado",
+          "publisher": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/29/davi-lamenta-morte-de-eunicio-e-anuncia-tres-dias-de-luto-no-senado"
+        },
+        {
+          "title": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
+          "publisher": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Boxer Betulio Gonzalez has died at seventy-seven.",
+      "prose": "Venezuelan boxer Betulio González, a three-time world flyweight champion, died aged 77, the country's sports ministry said.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Venezuelan boxing great Gonzalez dies at 77",
+          "publisher": "AFP via ARY News",
+          "url": "https://arynews.tv/venezuelan-boxing-great-gonzalez-dies-at-77"
+        }
+      ]
+    }
+  ]
+}
