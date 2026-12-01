@@ -1,0 +1,446 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 15,
+  "date": "2026-11-30",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Trial began at The Hague for Duterte, who pleaded not guilty.",
+      "prose": "Former Philippine president Rodrigo Duterte pleaded not guilty to three counts of crimes against humanity as his trial over killings in his anti-drug campaign opened at the International Criminal Court in The Hague.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect"
+        },
+        {
+          "title": "Former Philippine president Rodrigo Duterte pleads not guilty to crimes against humanity at ICC",
+          "publisher": "Asia News Network",
+          "url": "https://asianews.network/former-philippine-president-rodrigo-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc/"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Troops from Morocco, Albania, Kosovo signed on for Gaza.",
+      "prose": "Morocco, Kosovo and Albania agreed to join the international stabilisation force for Gaza, Board of Peace envoy Nickolay Mladenov said, as he told the United Nations Security Council that Israel should halt strikes that answer no immediate threat and that Hamas must stop all militant activity.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Kosovo, Albania and Morocco sign onto Board of Peace Gaza force",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force"
+        },
+        {
+          "title": "Board of Peace officials are briefing Trump and UN on Gaza developments",
+          "publisher": "Associated Press via News4JAX",
+          "url": "https://www.news4jax.com/news/world/2026/11/30/board-of-peace-officials-to-brief-trump-and-un-on-gaza-developments/"
+        },
+        {
+          "title": "Mladenov: Israel must stop airstrikes, Hamas must stop digging tunnels, using hospitals for cover",
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/mladenov-israel-must-stop-airstrikes-hamas-must-stop-digging-tunnels-using-hospitals-for-cover/"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Fire from Israeli forces killed three, among them a toddler.",
+      "prose": "Israeli fire killed three people in Gaza, among them a three-year-old girl and a 14-year-old, Gaza's civil defence agency said, and the Israeli military said one strike had targeted a Hamas member and that it was checking the other incident.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Gaza authorities say Israeli strikes kill three including girl",
+          "publisher": "AFP via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/11/gaza-authorities-say-israeli-strikes-kill-three-including-girl"
+        },
+        {
+          "title": "Gaza Authorities Say Israeli Strikes Kill Three Including Girl",
+          "publisher": "AFP via Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/arab-world/5347406-gaza-authorities-say-israeli-strikes-kill-three-including-girl"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Houthis had sent through Oman a proposal for peace with the Saudis.",
+      "prose": "Mahdi al-Mashat, head of the Houthis' Supreme Political Council, said the group had sent Oman a peace proposal for Saudi Arabia calling for a full ceasefire, open ports and airports, and an exchange of prisoners.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Houthis say 'peace' proposal sent to Oman for mediation with Saudis",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Saudi gasworks were set on fire by a drone of the Houthis.",
+      "prose": "A Houthi drone struck a civilian gas plant in Khamis Mushait in southwestern Saudi Arabia on Monday evening, starting a small fire but injuring no one, coalition spokesman Turki al-Maliki said.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Houthi drone attack sparks fire at Saudi gas plant",
+          "publisher": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Five years in prison, Sarkozy was told again by the judges.",
+      "prose": "A Paris appeals court upheld former French president Nicolas Sarkozy's conviction for criminal conspiracy over Libyan funding for his 2007 campaign and again sentenced him to five years in prison, though the sentence will not be enforced while he appeals to the Court of Cassation.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "'A seismic verdict': Former French president Nicolas Sarkozy sentenced to five years in prison",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case"
+        },
+        {
+          "title": "French ex-President Sarkozy convicted of criminal conspiracy in appeal over Libyan campaign funding",
+          "publisher": "Associated Press via KCRA",
+          "url": "https://www.kcra.com/article/former-french-president-sarkozy-alleged-deal-gadhafi/74562778"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Beaten, Sanchez resigned as the head of the Socialist party.",
+      "prose": "Pedro Sánchez resigned as leader of Spain's Socialist Party a day after its election defeat, saying he would step back from frontline politics but remain acting prime minister until parliament chooses a successor.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "After election loss, Spanish Prime Minister Pedro Sánchez resigns as leader of the Socialist Party",
+          "publisher": "Associated Press via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party"
+        },
+        {
+          "title": "Spain's Sanchez resigns as Socialist Party leader following election defeat",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Five road crossings to Russia were closed by Tallinn that evening.",
+      "prose": "Estonia closed its five road border crossings with Russia at seven in the evening, a step Foreign Minister Margus Tsahkna said answered a growing Russian sabotage campaign, with the closure to be reviewed after six months.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Estonia closes road border crossings with Russia, citing 'growing sabotage campaign'",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Fifty-seven were wounded and five were killed by the Russians.",
+      "prose": "Russian attacks killed five people and injured 57 across Ukraine over the previous day, local authorities said, and Ukraine's air force said Russia had launched 139 drones overnight.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russian attacks kill 5, injure 57 across Ukraine over past day as Russian drone strikes 7 kilometers from Polish border",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-57-across-ukraine-over-past-day-as-russian-drone-strikes-7-kilometers-from-polish-border/"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Nine states in Luxembourg chartered a bank to pay for defenses.",
+      "prose": "Canada and eight partners, among them Ukraine, Türkiye and Greece, signed in Luxembourg the founding charter of the Defence, Security and Resilience Bank, which aims to raise about 100 billion euros for defence.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "Nine nations sign charter for world's first global defence bank",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank"
+        },
+        {
+          "title": "Greece, Turkey join bloc in push to establish defense bank",
+          "publisher": "To Vima",
+          "url": "https://www.tovima.com/politics/greece-turkey-join-bloc-in-push-to-establish-defense-bank/"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Rebels advancing upon Uvira captured Luvungi.",
+      "prose": "Rebels of the Front for the Refoundation of the Nation, the rebranded M23, took the town of Luvungi in South Kivu, about 40 kilometres from Uvira, after overnight fighting with the Congolese army, and a provincial spokesman acknowledged its loss.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Le gouvernement provincial du Sud-Kivu dément le départ du gouverneur vers le Burundi",
+          "publisher": "Radio Okapi",
+          "url": "https://radiookapi.net/2026/11/30/actualite/securite/le-gouvernement-provincial-du-sud-kivu-dement-le-depart-du-gouverneur"
+        },
+        {
+          "title": "DR Congo Government Officials Flee to Burundi as FRN Rebels Approach Uvira",
+          "publisher": "KT Press",
+          "url": "https://www.ktpress.rw/2026/11/dr-congo-government-officials-flee-to-burundi-as-frn-rebels-approach-uvira/"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Fighting was fiercer in Blue Nile, and both of the sides claimed successes.",
+      "prose": "Fighting intensified in Sudan's Blue Nile state, where the Rapid Support Forces-aligned Tasees alliance said it had seized an area known as City 10 near Ed Damazin and the army said it had destroyed a rebel air-defence system, claims that could not be independently verified.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Fighting intensifies as Sudan's warring parties both claim control of Blue Nile territories",
+          "publisher": "Radio Dabanga",
+          "url": "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories"
+        },
+        {
+          "title": "RSF-SPLM-N Alliance Captures City 10 in Blue Nile",
+          "publisher": "Darfur24",
+          "url": "https://darfur24.com/en/2026/11/30/rsf-splm-n-alliance-captures-city-10-in-blue-nile/"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Some two billion dollars were raised by Dangote, a record.",
+      "prose": "Nigeria's Dangote Petroleum Refinery said its share offering had raised 2.8 trillion naira, about 2 billion dollars, in what Reuters and AFP described as Africa's biggest initial public offering, with trading due to begin on the Nigerian Exchange on Tuesday.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Nigeria's Dangote says $2 billion raised in Africa's biggest IPO",
+          "publisher": "AFP via Africanews",
+          "url": "https://www.africanews.com/2026/11/30/nigerias-dangote-says-2-billion-raised-in-africas-biggest-ipo/"
+        },
+        {
+          "title": "Nigeria's Dangote oil refinery raises $2 billion in Africa's biggest IPO",
+          "publisher": "Reuters via CNBC Africa",
+          "url": "https://www.cnbcafrica.com/2026/nigerias-dangote-oil-refinery-says-ipo-gets-272-subscription-rate"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Kim was invited by Xi for a visit of state to China.",
+      "prose": "China's Xinhua news agency and North Korean state media announced that Kim Jong Un would soon make a state visit to China at the invitation of President Xi Jinping, the first time Beijing has called one of his trips a state visit.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "N. Korean leader Kim Jong-un to make state visit to China 'soon'",
+          "publisher": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10953660"
+        },
+        {
+          "title": "Kim Jong Un expected to leave Monday for China state visit",
+          "publisher": "United Press International via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/kim-jong-un-expected-leave-064036273.html"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Wellington's planners prepared for a possible second election.",
+      "prose": "New Zealand's Electoral Commission said it had begun planning for a possible second general election, as coalition talks after the November 7 vote went on without a clear path to government.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "'We can't leave it for chance': Electoral Commission prepping for round two",
+          "publisher": "1News",
+          "url": "https://www.1news.co.nz/2026/11/30/we-cant-leave-it-for-chance-electoral-commission-prepping-for-round-two/"
+        },
+        {
+          "title": "Election live: Peters working towards 'stable, centre-right' government",
+          "publisher": "1News",
+          "url": "https://www.1news.co.nz/2026/11/30/election-live-opportunity-holds-balance-of-power-as-coalition-talks-begin/"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Vanuatu opened the talks on the fishing of tuna.",
+      "prose": "The Western and Central Pacific Fisheries Commission opened its annual session in Port Vila, where Vanuatu's acting prime minister, Johnny Koanapo, declared the meeting open and urged collective action to safeguard Pacific tuna.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "WCPFC23 opens in Port Vila with call for collective action to safeguard Pacific tuna resources",
+          "publisher": "Pacific Islands Forum Fisheries Agency",
+          "url": "https://www.ffa.int/2026/11/wcpfc23-opens-in-port-vila-with-call-for-collective-action-to-safeguard-pacific-tuna-resources/"
+        },
+        {
+          "title": "WCPFC23 opens in Port Vila with call for collective action to safeguard Pacific tuna resources",
+          "publisher": "Pacific Islands News Association",
+          "url": "https://pina.com.fj/2026/12/01/wcpfc23-opens-in-port-vila-with-call-for-collective-action-to-safeguard-pacific-tuna-resources/"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Felt in the capital, a quake of six point eight shook Chiapas.",
+      "prose": "A magnitude 6.8 earthquake struck southern Mexico's Chiapas state on Monday morning and was felt in Mexico City and Guatemala, and President Claudia Sheinbaum said the state governor had reported no deaths or damage.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Powerful 6.8 earthquake rocks southern Mexico, with no immediate damage reported",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/powerful-68-earthquake-rocks-southern-mexico-immediate-damage-138531360"
+        },
+        {
+          "title": "Sismo de 6.8 en Chiapas: gobernador reporta a Sheinbaum que no hay pérdidas humanas ni afectaciones",
+          "publisher": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/11/30/sismo-de-68-en-chiapas-gobernador-reporta-a-sheinbaum-que-no-hay-perdidas-humanas-ni-afectaciones/"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Troops were deployed in Bolivia during a strike by transporters.",
+      "prose": "Bolivia's armed forces began what they called a preventive nationwide deployment to guard critical infrastructure as transport unions started an indefinite strike over a rise in the price of diesel.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"
+        },
+        {
+          "title": "Bolivia orders military deployment as nationwide strikes kick off",
+          "publisher": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/bolivia-orders-military-deployment-nationwide-145453077.html"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Lawmakers voted, and Chile's Rabat survived an impeachment.",
+      "prose": "Chile's Chamber of Deputies rejected an opposition bid to impeach Justice Minister Fernando Rabat over sentence reductions for people convicted of child sexual abuse and of crimes against humanity, as 75 votes in favour fell short of the 77 required.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister"
+        },
+        {
+          "title": "Cámara frena acusación contra Rabat y pone fin al intento de destituirlo por liberación de pederastas",
+          "publisher": "BioBioChile",
+          "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/30/camara-frena-acusacion-contra-rabat-y-pone-fin-al-intento-de-destituirlo-por-liberacion-de-pederastas.shtml"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Haitian police took a stronghold of gangs before it was morning.",
+      "prose": "Haitian police backed by a task force took control before dawn of the Maranatha area of Grand Ravine in Port-au-Prince, a gang stronghold, and police said several armed men were killed and 25 firearms seized.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Haitian police attack gang stronghold, kidnapping lair while Jamaica issues warning",
+          "publisher": "Miami Herald via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/haitian-police-attack-gang-stronghold-214021247.html"
+        },
+        {
+          "title": "Grand Ravine: intervención de fuerzas de seguridad en Haití",
+          "publisher": "Diario Libre",
+          "url": "https://www.diariolibre.com/mundo/haiti/2026/11/30/grand-ravine-intervencion-de-fuerzas-de-seguridad-en-haiti/3736005"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Shares rose on Wall Street again, with the Nasdaq climbing the furthest.",
+      "prose": "On the last trading day of November, the S&P 500 rose 0.6 percent, the Nasdaq Composite gained 1.4 percent and the Dow Jones Industrial Average edged up 0.1 percent, giving Wall Street its first two-day winning streak in three weeks, the Associated Press reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks",
+          "publisher": "Associated Press via Boston.com",
+          "url": "https://www.boston.com/news/business/2026/11/30/more-gains-for-tech-stocks-send-wall-street-to-its-first-2-day-winning-streak-in-3-weeks/"
+        },
+        {
+          "title": "Stocks end final trading session of November higher",
+          "publisher": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Pakistan's first man in space came back in a capsule from China.",
+      "prose": "Pakistan's first astronaut, Muhammad Zeeshan Ali, returned to Earth before dawn in a Chinese capsule that landed in Inner Mongolia with two Chinese crewmates, after five days on the Tiangong space station.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Pakistan's first astronaut returns from China space station",
+          "publisher": "Dawn",
+          "url": "https://www.dawn.com/news/2048098"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Programs for AIDS lost eighteen percent of their funding from donors.",
+      "prose": "On the eve of World AIDS Day, UNAIDS said external funding for the HIV response fell by 18 percent in 2025, the largest drop in almost two decades, as about 1.2 million people acquired HIV and 570,000 died of AIDS-related illnesses that year.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "Access is key to ending AIDS, UN warns, in call to action",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/story/2026/11/1168904"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Gukesh the champion lost to Sindarov again at Geneva.",
+      "prose": "Uzbekistan's Javokhir Sindarov beat defending champion Gukesh Dommaraju of India for a second straight game in the World Chess Championship in Geneva, taking a 4-2 lead after game six.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "World Chess Championship: Sindarov strikes again, takes commanding 4-2 lead as Gukesh crumbles under time pressure",
+          "publisher": "The Tribune (India)",
+          "url": "https://www.tribuneindia.com/news/chess-match/world-chess-championship-sindarov-strikes-again-takes-commanding-4-2-lead-as-gukesh-crumbles-under-time-pressure"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Paul McGuinness has died, who managed the band out of Ireland.",
+      "prose": "Paul McGuinness, who managed the Irish band U2 from 1978 to 2013, died in London at the age of 75, his family said.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Former U2 manager Paul McGuinness dies aged 75",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/culture/music/2026/11/30/former-u2-manager-paul-mcguinness-dies-aged-75/"
+        },
+        {
+          "title": "U2 lead tributes to manager Paul McGuinness, who has died at 75",
+          "publisher": "BANG Showbiz via Yahoo News UK",
+          "url": "https://uk.news.yahoo.com/u2-lead-tributes-manager-paul-080000159.html"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Dead at ninety-nine is the coroner Thomas Noguchi.",
+      "prose": "Thomas Noguchi, the Japanese-born former Los Angeles County coroner who performed the autopsies of Marilyn Monroe and Robert Kennedy, has died at 99, the county medical examiner's office confirmed.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Thomas Noguchi, who performed autopsies on RFK and Marilyn Monroe, dies at 99",
+          "publisher": "Associated Press via ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-01/celebrity-coroner-thomas-noguchi-dies-aged-99/107445808"
+        },
+        {
+          "title": "Controversial celebrity coroner Thomas Noguchi dies at 99",
+          "publisher": "USA Today via Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/controversial-celebrity-coroner-thomas-noguchi-231207771.html"
+        }
+      ]
+    }
+  ]
+}
