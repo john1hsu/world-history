@@ -95,6 +95,12 @@
      "date": "2026-11-30",
      "verses": 26,
      "path": "books/2026/015.json"
+    },
+    {
+     "n": 16,
+     "date": "2026-12-01",
+     "verses": 26,
+     "path": "books/2026/016.json"
     }
    ]
   }
