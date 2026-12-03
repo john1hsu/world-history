@@ -1,0 +1,441 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 17,
+  "date": "2026-12-02",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Twenty-four died in the strikes, and ten of them perished in Kyiv.",
+      "prose": "Russian drone and missile attacks killed at least 24 people across Ukraine, including 10 in Kyiv, Al Jazeera and AFP reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russian attacks across Ukraine kill at least 24",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+        },
+        {
+          "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Six were killed in Kharkiv where people were waiting for buses.",
+      "prose": "A Russian strike on a bus station in Kharkiv killed at least six people waiting for buses, Ukrainian officials said.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+        },
+        {
+          "title": "Russian attacks across Ukraine kill at least 24",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Germany's embassy and the Opera were damaged in Kyiv.",
+      "prose": "The strikes on Kyiv damaged the German embassy and the National Opera of Ukraine, according to Al Jazeera and the Kyiv Independent.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russian attacks across Ukraine kill at least 24",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+        },
+        {
+          "title": "Ukraine war latest: 10 killed in Kyiv as Russia launches 35 jet-powered drones in daytime attack",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Three were killed in Bryansk by a drone, so the governor stated.",
+      "prose": "Three people were killed in Russia's Bryansk region by a Ukrainian explosive drone, Governor Yegor Kovalchuk said.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russian attacks across Ukraine kill at least 24",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Rubio warned at NATO the war could spread past its borders.",
+      "prose": "At a NATO foreign ministers' meeting in Brussels, US Secretary of State Marco Rubio warned that the Russia-Ukraine war could spill over, with what he called unimaginable dangers.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+        },
+        {
+          "title": "Russian attacks across Ukraine kill at least 24",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Poland proposed that NATO consider shooting down missiles.",
+      "prose": "Poland proposed that NATO consider intercepting Russian projectiles over Ukrainian airspace, after several Russian missiles entered Polish territory last month, PBS NewsHour reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Tsahkna, Estonia's minister, called for stronger deterrence.",
+      "prose": "Arriving at the NATO meeting in Brussels, Estonian Foreign Minister Margus Tsahkna said allies must strengthen deterrence and defence against the Russian threat.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "'Russia is attacking Europe': Estonian Foreign Minister calls for wider border closures",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/russia-is-attacking-europe-estonian-foreign-minister-calls-for-wider-border-closures"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Thirteen settlers were seized and six of their outposts demolished.",
+      "prose": "Israel's military said it demolished six Jewish settler outposts in the West Bank that had been sources of violence against Palestinians, arresting 13 settlers and confiscating six vehicles.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Israeli Troops Demolish Six Settler Outposts in Rare West Bank Crackdown",
+          "publisher": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/arab-world/5348110-israeli-troops-demolish-six-settler-outposts-rare-west-bank-crackdown"
+        },
+        {
+          "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Leo condemned as racist the arson attacks on the churches.",
+      "prose": "Pope Leo XIV, at his weekly general audience, condemned this week's arson attacks by Israeli settlers on Palestinian churches in the West Bank as racist and called for religious freedom for Christians and all Palestinians.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Pope Leo condemns 'racist' attacks on Palestinian Christian churches",
+          "publisher": "Reuters via The Irish Times",
+          "url": "https://www.irishtimes.com/world/middle-east/2026/12/02/pope-leo-condemns-racist-attacks-on-palestinian-churches/"
+        },
+        {
+          "title": "Pope Leo condemns attacks on Palestinian churches in West Bank as 'racist'",
+          "publisher": "CNN via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/pope-leo-condemns-attacks-palestinian-142429072.html"
+        },
+        {
+          "title": "Pope Leo XIV denounces settlers' attacks on Palestinian churches as 'racist'",
+          "publisher": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/pope-leo-xiv-denounces-settlers-attacks-on-palestinian-churches-as-racist-3014923"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Emirates left the Quad on Sudan with immediate effect.",
+      "prose": "The United Arab Emirates said it was withdrawing with immediate effect from the Quad, the four-country group with the US, Saudi Arabia and Egypt working to end Sudan's war, because its vision for peace had not won consensus.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+        },
+        {
+          "title": "Today in Africa — December 2, 2026: East Africa Mourns Ugandan Music Legend Jose Chameleone; UAE Pulls Out of Sudan Peace Mediation Group",
+          "publisher": "OkayAfrica",
+          "url": "https://www.okayafrica.com/today-in-africa-december-2-2026-east-africa-mourns-ugandan-music-legend-jose-chameleone-uae-pulls-out-of-sudan-peace-mediation-group/1442511"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Oxfam said cuts in aid gave Ebola a head start in Congo.",
+      "prose": "Oxfam said in a report that aid cuts and neglected water and sanitation infrastructure gave the Ebola outbreak in the Democratic Republic of the Congo a two-month head start.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Oxfam report shows neglect and missing aid gave Ebola outbreak a head start",
+          "publisher": "CIDRAP",
+          "url": "https://www.cidrap.umn.edu/ebola/oxfam-report-shows-neglect-and-missing-aid-gave-ebola-outbreak-head-start"
+        },
+        {
+          "title": "Today in Africa — December 2, 2026: East Africa Mourns Ugandan Music Legend Jose Chameleone; UAE Pulls Out of Sudan Peace Mediation Group",
+          "publisher": "OkayAfrica",
+          "url": "https://www.okayafrica.com/today-in-africa-december-2-2026-east-africa-mourns-ugandan-music-legend-jose-chameleone-uae-pulls-out-of-sudan-peace-mediation-group/1442511"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Lawmakers in Nigeria passed a budget rewritten.",
+      "prose": "Nigeria's House of Representatives passed a repealed and re-enacted 2026 budget of 66.46 trillion naira, about 1.28 trillion naira above President Bola Tinubu's proposal, Premium Times reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Reps pass ₦66.46trn revised 2026 budget after increasing estimates by ₦1.28trn",
+          "publisher": "Premium Times",
+          "url": "https://www.premiumtimesng.com/news/top-news/929605-reps-pass-%E2%82%A666-46trn-revised-2026-budget-after-increasing-estimates-by-%E2%82%A61-28trn.html"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Seventeen died in Papua as mobs set fire to houses.",
+      "prose": "At least 17 people were killed in Indonesia's Papua region as mobs burned homes, shops and vehicles following independence anniversary protests, police said.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Clashes in Indonesia's Papua region after protests leave 17 dead",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/violent-clashes-indonesias-papua-region-after-independence-anniversary-138597074"
+        },
+        {
+          "title": "17 killed in Indonesia's Papua region in independence anniversary unrest",
+          "publisher": "Associated Press via Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Members in Seoul passed a record budget in time for the deadline.",
+      "prose": "South Korea's National Assembly passed a record 825 trillion won budget for 2027, meeting the December 2 legal deadline.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Korea passes record W825tr budget as chip boom lifts tax revenue",
+          "publisher": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10957337"
+        },
+        {
+          "title": "Korea's National Assembly Passes Record 825 Trillion Won Budget",
+          "publisher": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/politics/2026/12/02/koreas-national-assembly-passes-record-825-trillion-won"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Loke was ordered by royal decree to return to his duties.",
+      "prose": "Malaysia's King Sultan Ibrahim ordered Anthony Loke to resume his duties as transport minister, weeks after Loke resigned in protest, Prime Minister Anwar Ibrahim said.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "King orders Anthony Loke to resume duties as Transport Minister, says Anwar",
+          "publisher": "The Star",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/02/king-orders-anthony-loke-to-resume-duties-as-transport-minister-says-anwar"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Ressa again took the stand as the trial of Duterte continued.",
+      "prose": "Journalist Maria Ressa continued her testimony as the first prosecution witness on the third day of former Philippine president Rodrigo Duterte's trial at the International Criminal Court.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "LIVE UPDATES: Duterte on ICC Trial | Dec. 2, 2026",
+          "publisher": "Philippine Daily Inquirer",
+          "url": "https://www.inquirer.net/497592/live-updates-duterte-on-icc-trial-dec-2-2026/"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Growth in Australia's economy was three tenths in the quarter.",
+      "prose": "Australia's economy grew 0.3 per cent in the September quarter, below expectations, official figures showed.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "ASX shrugs off weak GDP figures as oil bubbles up — as it happened",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+        },
+        {
+          "title": "Federal politics: Labor taps national secretary to review Victorian election wipe-out — as it happened",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-02/federal-politics-live-blog-december-2/107157676"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "And in Brazil the economy shrank four tenths in the quarter.",
+      "prose": "Brazil's economy shrank 0.4 per cent in the third quarter from the previous quarter, its first quarterly fall since 2021, figures from the statistics agency IBGE showed.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026, primeira queda desde 2021",
+          "publisher": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Justices heard the arguments on the banning of rifles.",
+      "prose": "The US Supreme Court heard more than two hours of arguments over bans on AR-15-style semiautomatic rifles in Connecticut and Cook County, Illinois.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Supreme Court appears likely to strike bans on AR-15 assault-style guns",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992"
+        },
+        {
+          "title": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/US/wireStory/supreme-court-weighs-assault-weapons-bans-major-amendment-138590367"
+        },
+        {
+          "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Senators passed the bill to release more records on Epstein.",
+      "prose": "The US Senate passed by voice vote a bill to force the Justice Department to release more of its records on Jeffrey Epstein, sending it to President Trump, PBS NewsHour reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Dow Jones rose for a seventh day, while Nvidia faltered.",
+      "prose": "The Dow Jones Industrial Average rose for a seventh straight session, its longest winning streak since May 2025, while Nvidia shares fell 3 per cent.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+        },
+        {
+          "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Warming has made El Nino six and a half times as likely.",
+      "prose": "University of Melbourne researchers found that human-caused warming made an El Niño as strong as the one now under way about six and a half times as likely, AAP reported.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "Prepare for heatwaves, weather whiplash as El Niño hits",
+          "publisher": "AAP",
+          "url": "https://aapnews.aap.com.au/news/humans-raise-the-risk-of-a-once-in-a-millennium-el-nino"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Pieter Coetze broke the world record in Beijing in the backstroke.",
+      "prose": "South African swimmer Pieter Coetzé won the 100m backstroke at the World Short Course Championships in Beijing in a world record 47.89 seconds, the first man under 48 seconds.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Coetzé smashes world record en route to 100m backstroke gold",
+          "publisher": "The Herald (South Africa)",
+          "url": "https://theherald.co.za/sport/more-sport/2026-12-02-coetze-smashes-world-record-en-route-to-100m-backstroke-gold/"
+        },
+        {
+          "title": "Swimming-Coetze shatters world record as first man to go under 48 seconds in 100m backstroke",
+          "publisher": "Reuters via KFGO",
+          "url": "https://kfgo.com/2026/12/02/swimming-coetze-shatters-world-record-as-first-man-to-go-under-48-seconds-in-100m-backstroke/"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Baseball has entered a lockout over a salary ceiling.",
+      "prose": "Major League Baseball's owners locked out the players from one minute past midnight Eastern time on Wednesday, after the labour deal expired, in a dispute over their push for a salary cap.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "MLB institutes lockout as owners push salary cap. Here's what to know.",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/"
+        },
+        {
+          "title": "MLB announces lockout amid dispute over salary cap",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/GMA/Culture/mlb-lockout-salary-cap-dispute-halt-baseball/story?id=138561073"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Fans in Uganda were mourning the death of the singer Mayanja.",
+      "prose": "Ugandan singer Jose Chameleone, born Joseph Mayanja, died aged 47, his management announced, drawing tributes in Uganda and across East Africa.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Ugandan Music Legend Jose Chameleone Dies At 47, Family Appeals for Privacy",
+          "publisher": "Capital FM via allAfrica",
+          "url": "https://allafrica.com/stories/202612020041.html"
+        },
+        {
+          "title": "Today in Africa — December 2, 2026: East Africa Mourns Ugandan Music Legend Jose Chameleone; UAE Pulls Out of Sudan Peace Mediation Group",
+          "publisher": "OkayAfrica",
+          "url": "https://www.okayafrica.com/today-in-africa-december-2-2026-east-africa-mourns-ugandan-music-legend-jose-chameleone-uae-pulls-out-of-sudan-peace-mediation-group/1442511"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Death took the saxophone player of James Brown, Maceo Parker.",
+      "prose": "Maceo Parker, the funk saxophonist who played with James Brown, George Clinton's bands and Prince, has died at 83, his family announced.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Maceo Parker, Saxophonist for James Brown and Prince, Dies at 83",
+          "publisher": "Parade via Yahoo Entertainment",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/maceo-parker-saxophonist-james-brown-214448600.html"
+        },
+        {
+          "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+        }
+      ]
+    }
+  ]
+}
