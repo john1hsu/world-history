@@ -1,0 +1,436 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 18,
+  "date": "2026-12-03",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Four were killed and twelve hurt at a mall in Kyiv, said the mayor.",
+      "prose": "A Russian strike hit a shopping centre in Kyiv's Obolon district on Thursday morning, killing at least four people and injuring 12, Mayor Vitali Klitschko said.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russia strikes shopping center in Kyiv, killing at least 4, injuring 12",
+          "publisher": "The Kyiv Independent via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/russia-strikes-shopping-center-kyiv-083900300.html"
+        },
+        {
+          "title": "The alert was over—then a Russian drone hit a Kyiv mall by the metro and killed four in the third daytime attack in three days",
+          "publisher": "Euromaidan Press",
+          "url": "https://euromaidanpress.com/2026/12/03/the-alert-was-over-then-a-russian-drone-hit-a-kyiv-mall-by-the-metro-and-killed-four-in-the-third-daytime-attack-in-three-days/"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Germany called in the envoy of Russia for damage in Kyiv.",
+      "prose": "Germany summoned Russia's ambassador after a Russian strike the previous day damaged the German embassy in Kyiv, and Foreign Minister Johann Wadephul said Russia was trying to provoke Germany; Russia's embassy in Berlin said no proof of Russian involvement had been given.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Berlin summons Russian envoy after strike damages Kyiv embassy",
+          "publisher": "AFP via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/berlin-summons-russian-envoy-strike-162347387.html"
+        },
+        {
+          "title": "Berlin Summons Russian Ambassador Day After Strike Damages Kyiv Embassy",
+          "publisher": "AFP via Kyiv Post",
+          "url": "https://www.kyivpost.com/post/91961"
+        },
+        {
+          "title": "Germany Summons Russian Ambassador After 'Provocative' Attack Near Embassy in Kyiv",
+          "publisher": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Moscow claimed that its forces had struck two ships near Odesa.",
+      "prose": "Russia's defence ministry said its forces had struck two cargo vessels carrying weapons and military equipment for Ukraine in the Black Sea near Odesa overnight, a claim Reuters could not immediately confirm.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russia hits Ukraine's Kharkiv, cargo vessels near Odesa",
+          "publisher": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/russia-hits-ukraines-kharkiv-cargo-053402449.html"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Anand of Canada said that support for Ukraine must not falter.",
+      "prose": "Canadian Foreign Minister Anita Anand, at an OSCE ministers' meeting in Lugano, Switzerland, said Western countries must keep supporting Ukraine's defence and that fatigue was not an option.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Canada says fatigue not an option on support for Ukraine",
+          "publisher": "Reuters via Arab News",
+          "url": "https://www.arabnews.com/world/canada-says-fatigue-not-an-option-on-support-for-ukraine-3015043"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Denmark and France had a nuclear pact to be signed there in Paris.",
+      "prose": "Danish Prime Minister Mette Frederiksen was due to meet French President Emmanuel Macron in Paris to sign a declaration of intent on cooperation in nuclear deterrence, her office said.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Denmark and France to sign nuclear deterrence cooperation declaration",
+          "publisher": "The Copenhagen Post",
+          "url": "https://cphpost.dk/2026-12-03/news/round-up/denmark-and-france-to-sign-nuclear-deterrence-cooperation-declaration/"
+        },
+        {
+          "title": "Denmark signs up to French nuclear deterrence as US ties fray",
+          "publisher": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/articles/denmark-says-sign-nuclear-deterrence-062028758.html"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Vatican experts found that nuns were abused by their leaders.",
+      "prose": "The Pontifical Commission for the Protection of Minors published its third annual report, which found evidence that many nuns and friars had suffered abuse by their superiors and said that much remained to be done.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Protection of Minors: Third Safeguarding Report urges justice in truth",
+          "publisher": "Vatican News",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html"
+        },
+        {
+          "title": "Vatican finds 'many' nuns, friars abused by Catholic Church superiors",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Guards in Iran said a tanker had burned when it struck on a sea mine.",
+      "prose": "Iran's Revolutionary Guards said an oil tanker leaving the Strait of Hormuz under the protection of US military aircraft exploded and caught fire after hitting a sea mine, without naming the vessel.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
+          "publisher": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/irans-revolutionary-guards-tanker-hit-105648452.html"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Eisenkot gained new partners in talks as six broke from Bennett.",
+      "prose": "Six lawmakers from Naftali Bennett's party broke with him to negotiate directly with Gadi Eisenkot, who is tasked with forming Israel's next government, after Bennett rejected a minority government backed by the Arab-led Joint List.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Six Israeli MPs defect from Bennett's party, enter talks with Eisenkot",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Gaza's rains drowned a boy, and they flooded thousands of shelters.",
+      "prose": "A five-year-old boy drowned in southern Gaza as a winter storm flooded or damaged more than 20,000 tents sheltering displaced families, Gaza's government media office and emergency committee said.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen"
+        },
+        {
+          "title": "Five-year-old drowns and 22,500 tents damaged in Gaza floods",
+          "publisher": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/03/five-year-old-drowns-and-22500-tents-damaged-in-gaza-floods/"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Jeffers announced that troops, five hundred, would soon be in Rafah.",
+      "prose": "US Major General Jasper Jeffers, commander of the International Stabilization Force for Gaza, said up to 500 troops would deploy to the Israeli-controlled Rafah area within 60 days.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Chief of international Gaza force says 500 troops to deploy to Rafah within 60 days",
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/"
+        },
+        {
+          "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
+          "publisher": "Reuters via Military Times",
+          "url": "https://www.militarytimes.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Lawmakers voted that Abiy would rise to be president next year.",
+      "prose": "Ethiopia's parliament approved constitutional amendments giving the president executive powers, under which Prime Minister Abiy Ahmed is to be sworn in as president on 9 April 2027 for a six-year term, Reuters reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Ethiopian lawmakers approve constitutional changes that will see prime minister become president",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/ethiopian-lawmakers-approve-constitutional-prime-minister-become-president-138645330"
+        },
+        {
+          "title": "Ethiopia's Prime Minister Abiy to become president following constitutional changes",
+          "publisher": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/articles/ethiopias-prime-minister-abiy-become-144320049.html"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Lodgings for workers of aid in Nyala were hit in a drone strike.",
+      "prose": "UN Secretary-General António Guterres condemned a drone strike overnight on a guesthouse housing UN and aid-group staff in Nyala, the capital of Sudan's South Darfur state.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168923"
+        },
+        {
+          "title": "UN chief condemns attack on aid worker residence in Sudan",
+          "publisher": "AFP via Arab News",
+          "url": "https://www.arabnews.com/middle-east/sudan-drone-strike-on-un-aid-worker-residence-wounds-several-3015047"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Former leaders of Africa met in Accra with Mahama.",
+      "prose": "Former African leaders including Olusegun Obasanjo and Uhuru Kenyatta met in Accra for a dialogue on Africa's future hosted by Ghana's President John Mahama.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Uhuru joins high-level Africa dialogue in Accra, Ghana",
+          "publisher": "The Star (Kenya)",
+          "url": "https://www.the-star.co.ke/news/2026-12-03-uhuru-joins-high-level-africa-dialogue-in-accra-ghana"
+        },
+        {
+          "title": "Ghana hosts former African leaders in Accra for dialogue on the continent's future",
+          "publisher": "3News",
+          "url": "https://3news.com/news/ghana-hosts-former-african-leaders-dialogue"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Kim Jong Un's state visit had ended, according to China.",
+      "prose": "China's foreign ministry said North Korean leader Kim Jong Un's state visit had ended, after state media reported that he spent Thursday in Tianjin.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "N. Korea's Kim wraps up state visit to China: Beijing",
+          "publisher": "Yonhap via The Korea Times",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261203/n-koreas-kim-wraps-up-state-visit-to-china-beijing"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Kim Keon Hee, wife of Yoon, will be serving her five years in prison.",
+      "prose": "South Korea's Supreme Court upheld the five-year prison sentence of former first lady Kim Keon Hee, wife of former President Yoon Suk Yeol, for accepting luxury goods from people seeking favours.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Supreme Court finalizes Kim Keon Hee's 5-year term",
+          "publisher": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10958142"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Dead, said Nepal, were the thousands lost in the flooding of August.",
+      "prose": "Nepal declared dead the 3,915 people missing since glacial flash floods on 26 August, raising the official death toll to 5,366, the country's disaster authority said.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Nepal Declares 3,915 Missing Flood Victims Dead as Death Toll Rises to 5,366",
+          "publisher": "The Sentinel (Assam)",
+          "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/nepal-declares-3915-missing-flood-victims-dead-as-death-toll-rises-to-5366"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Ten have died in the riots in Papua, said the officials.",
+      "prose": "Indonesian officials said the death toll from riots across several Papuan regions earlier in the week had risen to 10, and President Prabowo Subianto ordered order restored and an investigation.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Death toll from Papua riots rises to 10, officials say",
+          "publisher": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/death-toll-papua-riots-rises-031808052.html"
+        },
+        {
+          "title": "Death toll from Papua riots rises to 10",
+          "publisher": "The Jakarta Post",
+          "url": "https://www.thejakartapost.com/indonesia/2026/12/03/death-toll-from-papua-riots-rises-to-10"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Senators sat once again for the trial of Sara Duterte.",
+      "prose": "The Philippine Senate, sitting as an impeachment court, held the 48th day of Vice President Sara Duterte's trial, with her own testimony set for Friday.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "LIVE UPDATES: Sara Duterte Impeachment Trial (Dec. 3, 2026)",
+          "publisher": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1011510/live-updates-sara-duterte-impeachment-trial-dec-3-2026/story/"
+        },
+        {
+          "title": "LIVE: Sara Duterte impeachment trial, Dec. 3",
+          "publisher": "Philstar",
+          "url": "https://www.philstar.com/headlines/2026/12/03/2574347/live-sara-duterte-impeachment-trial-dec-3"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Millions of dollars for Fiji's drought were pledged by Australia.",
+      "prose": "Australia committed four million Fijian dollars to Fiji's drought response, Senator Nita Green announced in Suva, PACNEWS reported.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "PACNEWS ONE, 04 DECEMBER 2026",
+          "publisher": "PACNEWS via Islands Business",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-one-04-december-2026/"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Sheinbaum said she was hopeful a trade deal was near with the White House.",
+      "prose": "Mexican President Claudia Sheinbaum said she was very optimistic about an interim trade agreement with the United States, while saying Mexico's constitution and energy sovereignty were not at risk.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Sheinbaum 'optimistic' as Mexico, US near interim trade deal: Thursday's mañanera recapped",
+          "publisher": "Mexico News Daily",
+          "url": "https://mexiconewsdaily.com/politics/sheinbaum-us-interim-trade-deal-december-3-mananera/"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Huang of Nvidia told the senators chips had been smuggled.",
+      "prose": "Nvidia chief executive Jensen Huang told the Senate Banking Committee that computers containing Nvidia chips were being smuggled, while saying the company had not knowingly sold restricted chips to diverters.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee",
+          "publisher": "Tech Policy Press",
+          "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/"
+        },
+        {
+          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Bitcoin fell by a tenth and the Dow Jones slipped by a hundred.",
+      "prose": "The Dow Jones Industrial Average fell 100.45 points to 51,156.87, ending its winning streak, while bitcoin fell by more than ten percent to a two-year low.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        },
+        {
+          "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Scientists said that El Nino was stronger than ever recorded.",
+      "prose": "The World Meteorological Organization said the current El Nino is the strongest since modern records began in 1950 and is almost certain to last through March 2027.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "UN weather agency forecasts El Niño to last through March as effects spur drought and floods",
+          "publisher": "Associated Press via KSAT",
+          "url": "https://www.ksat.com/news/world/2026/12/03/un-weather-agency-forecasts-el-nino-to-last-through-march-as-effects-spur-drought-and-floods/"
+        },
+        {
+          "title": "El Nino reaches record strength, will continue to bring impacts well into 2027: Report",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/el-nino-reaches-record-strength-continue-bring-impacts/story?id=138617268"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Henna and taekwondo were entered on lists of UNESCO.",
+      "prose": "Meeting in Xiamen, China, UNESCO's intangible heritage committee inscribed henna traditions shared by 17 countries including India, and North Korea's taekwondo, on its representative list.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "North Korea's Taekwondo Inscribed on UNESCO List Alone, Joint Inter-Korean Bid Falls Through",
+          "publisher": "SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008876000"
+        },
+        {
+          "title": "From Wedding Rituals to Cultural Heritage: Henna's UNESCO Recognition Takes India's Count to 17",
+          "publisher": "Indian Masterminds",
+          "url": "https://indianmasterminds.com/news/henna-unesco-intangible-cultural-heritage-india-17-elements-255621/"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Kansas City defeated the Rams by seven on Thursday.",
+      "prose": "The Kansas City Chiefs beat the Rams 17-10 in the NFL's Thursday night game.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Chiefs-Rams on 'Thursday Night Football': What We Learned from Kansas City's 17-10 win",
+          "publisher": "NFL.com",
+          "url": "https://www.nfl.com/news/chiefs-rams-on-thursday-night-football-what-we-learned-from-kansas-city-s-17-10-win"
+        },
+        {
+          "title": "The Kansas City Chiefs Get a Huge Win on Thursday Night Football",
+          "publisher": "Men's Journal via Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-huge-win-042857136.html"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Hungary's scholar and minister Glatz has died in his eighties.",
+      "prose": "Hungarian historian Ferenc Glatz, culture minister in 1989-1990 and president of the Hungarian Academy of Sciences from 1996 to 2002, has died in his eighties, it was announced.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Meghalt Glatz Ferenc történész, korábbi miniszter",
+          "publisher": "MTI via HVG",
+          "url": "https://hvg.hu/itthon/20261203_meghalt-glatz-ferenc-korabbi-miniszter"
+        },
+        {
+          "title": "Meghalt Glatz Ferenc Széchenyi-díjas történész, az MTA korábbi elnöke",
+          "publisher": "Telex",
+          "url": "https://telex.hu/techtud/2026/12/03/meghalt-glatz-ferenc-tortenesz"
+        }
+      ]
+    }
+  ]
+}
