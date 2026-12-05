@@ -1,0 +1,419 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 19,
+  "date": "2026-12-04",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Missiles at night struck Kyiv; two died and a dozen were wounded.",
+      "prose": "Late on Friday, Russian ballistic missiles struck Kyiv, killing at least two people and injuring 12, Ukraine's Prime Minister Serhii Koretskyi said.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Attack on Kyiv: at least two killed and 12 injured",
+          "publisher": "Ukrainian National News",
+          "url": "https://unn.ua/en/news/attack-on-kyiv-at-least-two-killed-and-12-injured"
+        },
+        {
+          "title": "Ballistic missiles slam Kyiv after air raid alarms sound",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
+        },
+        {
+          "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Five were killed at Sarov when a charge of powder exploded.",
+      "prose": "Russia's Federal Nuclear Center in Sarov said a powder charge had detonated spontaneously at a production site on Thursday evening, and Russian media, citing the Emergencies Ministry, reported that five people were killed.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "'Serious' incident at Russian nuclear research facility kills 5, authorities say",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/"
+        },
+        {
+          "title": "The incident at a nuclear center in the Russian Federation poses no threat to the population of Ukraine, the State Center for Nuclear Safety says",
+          "publisher": "Ukrainian National News",
+          "url": "https://unn.ua/en/news/the-incident-at-a-nuclear-center-in-the-russian-federation-poses-no-threat-to-the-population-of-ukraine-the-state-center-for-nuclear-safety-says"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Davos voted to offer Lagarde the chair of its forum.",
+      "prose": "The World Economic Forum's Board of Trustees voted unanimously to offer the post of chair to European Central Bank President Christine Lagarde, proposing that she start in the second half of March, the forum said.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "WEF votes to offer position of chair to Christine Lagarde",
+          "publisher": "World Economic Forum",
+          "url": "https://www.weforum.org/media/wef-votes-to-offer-position-of-chair-to-christine-lagarde"
+        },
+        {
+          "title": "Christine Lagarde elected as head of World Economic Forum",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Hezbollah's followers rose in a day of rage through the country.",
+      "prose": "Hezbollah supporters protested across Lebanon in a \"day of rage\" on the fourth day of demonstrations against the government's referral of an explosives-smuggling case to court, and senior official Wafiq Safa said the government would not be able to disarm the group, Reuters reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah",
+          "publisher": "Reuters via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/anti-government-protesters-gather-across-lebanon-day-rage-called-hezbollah"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Three of the soldiers were hurt by a grenade near the protest.",
+      "prose": "A grenade and gun attack wounded three Lebanese soldiers patrolling near a Hezbollah protest on the airport road in Beirut, and the army said it was investigating.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Three of the tankers had struck sea mines in the strait, said the guardsmen.",
+      "prose": "Iran's Revolutionary Guards navy said three tankers had struck naval mines in the Strait of Hormuz since Thursday night and two others travelling with them had turned back, claims that could not be independently verified.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Iran says 3 tankers struck mines in Strait of Hormuz, and other Mideast news",
+          "publisher": "Associated Press via KSAT",
+          "url": "https://www.ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+        },
+        {
+          "title": "Iran's Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz",
+          "publisher": "Reuters via gCaptain",
+          "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Tens of thousands of followers of Sadr rallied for Zaidi.",
+      "prose": "Tens of thousands of followers of Shiite cleric Muqtada al-Sadr gathered for Friday prayers in Baghdad's Tahrir Square to back the government of Iraqi Prime Minister Ali al-Zaidi, the Associated Press reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Iran says 3 tankers struck mines in Strait of Hormuz, and other Mideast news",
+          "publisher": "Associated Press via KSAT",
+          "url": "https://www.ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Gunfire from Israel's forces had killed a girl, said the medics.",
+      "prose": "A young girl was killed by Israeli fire east of Deir al-Balah in central Gaza, medical sources said, and three other Palestinians were wounded in the south of the territory.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Israeli fire kills child, wounds 3 Palestinians in Gaza despite ceasefire",
+          "publisher": "Anadolu via A News",
+          "url": "https://www.anews.com.tr/world/2026/12/04/israeli-fire-kills-child-wounds-3-palestinians-in-gaza-despite-ceasefire"
+        },
+        {
+          "title": "UPDATE: Girl killed by Israeli army fire in Deir al-Balah in central Gaza",
+          "publisher": "WAFA",
+          "url": "https://english.wafa.ps/Pages/Details/177571"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Meningitis in Gaza had risen fourfold, said the doctors.",
+      "prose": "The World Health Organization said Gaza had recorded more than 570 suspected meningitis cases since mid-October, four times as many as in the same period last year, with three deaths and most cases in infants.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "UN News Today 04 December 2026",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/audio/2026/12/1168935"
+        },
+        {
+          "title": "UN Geneva press briefing, 4 December 2026",
+          "publisher": "UN Geneva",
+          "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-04.txt"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Ethiopia's leader defended the change in its charter.",
+      "prose": "Ethiopian Prime Minister Abiy Ahmed said a constitutional amendment that is to make him president had been passed without any legal violation, while some opposition parties disputed its legitimacy.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Africa news today: Ethiopia's Abiy defends charter, DRC blames Rwanda",
+          "publisher": "DNE Africa",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-abiy-drc/"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Congo accused Rwanda of launching a new offensive.",
+      "prose": "Congo's foreign ministry accused Rwandan forces and the AFC/M23 rebels of launching a new offensive in South Kivu, and Rwanda had not responded by Friday evening.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Africa news today: Ethiopia's Abiy defends charter, DRC blames Rwanda",
+          "publisher": "DNE Africa",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-abiy-drc/"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Cholera surged in Somalia, with cases the highest of the year.",
+      "prose": "The World Health Organization said Somalia had recorded more than 2,500 suspected cholera and acute watery diarrhoea cases in a week, the highest weekly figure of the year, as floods displaced more than 15,000 people.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "UN News Today 04 December 2026",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/audio/2026/12/1168935"
+        },
+        {
+          "title": "UN Geneva press briefing, 4 December 2026",
+          "publisher": "UN Geneva",
+          "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-04.txt"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Gambians readied to vote, and Barrow was seeking a third term.",
+      "prose": "Gambians prepared to vote on Saturday in a presidential election cast with marbles, in which President Adama Barrow is seeking a third term against six challengers.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Gambians are voting with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Sixty-two had been killed in the Papua riots since Tuesday.",
+      "prose": "Indonesian police said at least 62 people had been killed and 69 injured in riots in Papua since Tuesday, and more than 11,000 residents had been evacuated, Reuters reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
+          "publisher": "Reuters via The Standard",
+          "url": "https://www.thestandard.com.hk/world/article/350522/At-least-62-killed-in-Indonesias-Papua-riots-since-Tuesday-police-say"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Sara Duterte denied that she owned the accounts with her father.",
+      "prose": "Philippine Vice President Sara Duterte testified for the first time at her impeachment trial and denied owning bank accounts listed jointly with her father, former president Rodrigo Duterte.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Sara Duterte denies joint bank accounts with father Rodrigo at impeachment trial",
+          "publisher": "The Philippine Star",
+          "url": "https://www.philstar.com/headlines/2026/12/04/2574616/sara-duterte-denies-joint-bank-accounts-father-rodrigo-impeachment-trial"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Shares fell in Asia; the market of Seoul lost five in a hundred.",
+      "prose": "Asian shares fell, with South Korea's Kospi down 5% and Japan's Nikkei 225 down 2.7%, the Associated Press reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "THE CLOSING BELL: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+          "publisher": "Associated Press via WPTF",
+          "url": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Labor would learn from Victoria's voting, said Albanese.",
+      "prose": "Australian Prime Minister Anthony Albanese said Labor would take lessons from its heavy defeat in the Victorian state election, which the party's national president and secretary are to review.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "Federal politics: PM says 'we're not complacent' and lessons to be learnt from Victorian election",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-04/federal-politics-live-blog-december-4/107460020"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Lula declared that Brazil would break with the rules of the union.",
+      "prose": "At a Mercosur summit in Montevideo, Brazilian President Luiz Inacio Lula da Silva said Brazil would break with the bloc's rule of negotiating trade deals jointly, accusing Argentina and Uruguay of striking their own deals.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Brazil's Lula breaks with Mercosur rules, warning South America's trade bloc is unraveling",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/Business/wireStory/brazils-lula-breaks-mercosur-rules-warning-south-americas-138670283"
+        },
+        {
+          "title": "Mercosur summit opens in Montevideo with Lula and Milei at the same table",
+          "publisher": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Leaders of Mercosur backed Argentina's claim to the Falklands.",
+      "prose": "Mercosur presidents signed a declaration backing Argentina's rights in its sovereignty dispute with Britain over the Falkland (Malvinas) Islands, as Argentina's Javier Milei took over the bloc's rotating presidency, MercoPress reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Mercosur presidents back Argentina over oil activity in the Falklands",
+          "publisher": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Bolton, adviser to Trump, was sentenced to six months in prison.",
+      "prose": "A federal judge in Maryland sentenced John Bolton, a former national security adviser to President Donald Trump, to six months in prison for mishandling classified information, after he pleaded guilty in June.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Trump's ex-national security adviser Bolton sentenced to six months in prison",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison"
+        },
+        {
+          "title": "Ex-Trump adviser John Bolton sentenced to 6 months over classified docs, tells judge 'I am sorry'",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Shares of Nvidia fell by nearly eight in a hundred.",
+      "prose": "Nvidia shares fell 7.8%, leading a sell-off in artificial intelligence stocks that pulled the S&P 500 down 1.5% and the Nasdaq down 2.4%, on a day a report showed US employers cut 6,000 jobs in November, the Associated Press reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "THE CLOSING BELL: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+          "publisher": "Associated Press via WPTF",
+          "url": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+        },
+        {
+          "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+          "publisher": "Associated Press via Local10",
+          "url": "https://www.local10.com/tech/2026/12/04/drops-for-nvidia-and-other-ai-stocks-erase-wall-streets-gain-for-the-week/"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Trump gave a forest in California the name of John Wayne.",
+      "prose": "President Donald Trump signed an executive order renaming California's San Bernardino National Forest the John Wayne National Forest, days after Orange County voted to drop the actor's name from its airport.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Trump renames California national forest after John Wayne days after airport removal",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/US/wireStory/trump-renames-california-national-forest-after-john-wayne-138681997"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Trade of the world, said the agency, looked to be setting a record.",
+      "prose": "UN Trade and Development said global trade was set to reach a record of about $41 trillion this year, more than $5 trillion above last year.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "UN Geneva press briefing, 4 December 2026",
+          "publisher": "UN Geneva",
+          "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-04.txt"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Cannabis smoke was classed as a probable cause of a cancer.",
+      "prose": "The International Agency for Research on Cancer, the World Health Organization's cancer agency, classified cannabis smoking as probably carcinogenic to humans, citing limited evidence of a link to one type of testicular cancer.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "UN News Today 04 December 2026",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/audio/2026/12/1168935"
+        },
+        {
+          "title": "UN Geneva press briefing, 4 December 2026",
+          "publisher": "UN Geneva",
+          "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-04.txt"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Tarek Lamroum of Libya won the award named for Nansen.",
+      "prose": "The UN refugee agency named Libyan human rights defender Tarek Lamroum as the global laureate of the 2026 Nansen Refugee Award.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "UN Geneva press briefing, 4 December 2026",
+          "publisher": "UN Geneva",
+          "url": "https://transcripts.un.org/en/briefing/geneva/2026-12-04.txt"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "text": "Buffalo beat Vancouver by six goals to four in the evening.",
+      "prose": "In the National Hockey League, Buffalo beat Vancouver 6-4.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Scores and schedule for Friday, Dec. 4, 2026",
+          "publisher": "The Canadian Press via Lethbridge Herald",
+          "url": "https://lethbridgeherald.com/sports/national-sports/2026/12/04/scores-and-schedule-for-friday-dec-4-2026/"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "text": "Siegel, composer for Eurovision, has died in his eighties.",
+      "prose": "German composer Ralph Siegel, who wrote 24 Eurovision Song Contest entries including Germany's first winning song in 1982, died aged 81, Eurovoix reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Germany: Ralph Siegel Dies Aged 81",
+          "publisher": "Eurovoix",
+          "url": "https://eurovoix.com/2026/12/04/germany-ralph-siegel-dies-aged-81/"
+        }
+      ]
+    }
+  ]
+}
