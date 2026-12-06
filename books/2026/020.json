@@ -1,0 +1,388 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 20,
+  "date": "2026-12-05",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Twelve at the least were killed in Ukraine by attacks out of Russia.",
+      "prose": "Russian missile, drone and glide-bomb attacks from Friday night through Saturday killed at least 12 people across Ukraine, including four in an afternoon strike on Zaporizhzhia, Ukrainian officials said.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "At least 12 people killed in Russian attacks across Ukraine",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+        },
+        {
+          "title": "12 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+          "publisher": "Reuters via The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Damage was done to the dam at Kaniv, and traffic was halted.",
+      "prose": "The Kaniv hydroelectric dam on the Dnipro was damaged in the attacks and traffic across it was suspended, said Cherkasy regional governor Ihor Taburets, while Prime Minister Serhii Koretskyi said the station, a main target, had no military purpose.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "12 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+          "publisher": "Reuters via The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
+        },
+        {
+          "title": "At least 12 people killed in Russian attacks across Ukraine",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Russia's attacks might be crimes of war, said Kallas for Europe.",
+      "prose": "European Union foreign policy chief Kaja Kallas said Russia's recent attacks on civilian targets were indiscriminate and deliberate and could amount to war crimes.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "EU says recent Russian attacks could be war crimes as strikes kill four in Ukraine",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Hezbollah's followers blocked the roads for a fifth day of protest.",
+      "prose": "Hezbollah supporters blocked major roads in Beirut for a fifth straight day, protesting the government's referral of a seized Hezbollah explosives shipment to the Judicial Council.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+          "publisher": "AFP via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
+        },
+        {
+          "title": "Hezbollah vows open-ended protests as Beirut unrest enters 5th day",
+          "publisher": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/hezbollah-vows-to-protest-government-decisions-indefinitely-3015335"
+        },
+        {
+          "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+          "publisher": "Euronews via Yahoo News Singapore",
+          "url": "https://sg.news.yahoo.com/hezbollah-vows-continue-protests-indefinitely-202409784.html"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Qassem, their leader, declared that the protests would know of no deadline.",
+      "prose": "Hezbollah leader Naim Qassem said in a televised speech that the protests would continue without a deadline until the government reversed its decisions.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Hezbollah vows open-ended protests as Beirut unrest enters 5th day",
+          "publisher": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/hezbollah-vows-to-protest-government-decisions-indefinitely-3015335"
+        },
+        {
+          "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+          "publisher": "AFP via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
+        },
+        {
+          "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+          "publisher": "Euronews via Yahoo News Singapore",
+          "url": "https://sg.news.yahoo.com/hezbollah-vows-continue-protests-indefinitely-202409784.html"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Eighty and more of the troops and police had been injured since Tuesday.",
+      "prose": "Prime Minister Nawaf Salam said more than 80 soldiers and security personnel had been hurt in clashes with protesters since Tuesday, calling the unrest warfare rather than protest, AFP reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+          "publisher": "AFP via Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Victory, said Araghchi at Doha, belonged to his country.",
+      "prose": "At the Doha Forum, which opened on Saturday, Iranian Foreign Minister Abbas Araghchi said Iran had defeated the United States on the battlefield.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Iran War Dominates Discussion At Doha Forum. Tehran's Foreign Minister Claims Country 'Defeated' U.S.",
+          "publisher": "International Business Times",
+          "url": "https://www.ibtimes.com/doha-forum-iran-us-hostilities-araghchi-3810558"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Britain's chief of the spies said to brace for disruption to networks.",
+      "prose": "Blaise Metreweli, chief of Britain's MI6, told the Doha Forum that the world should prepare for broad and complex cyber disruption and warned of potentially catastrophic risks from artificial intelligence.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "MI6 chief warns of AI's 'catastrophic risks' - cyber disruption ahead",
+          "publisher": "Associated Press via 1News",
+          "url": "https://www.1news.co.nz/2026/12/06/mi6-chief-warns-of-ais-catastrophic-risks-cyber-disruption-ahead/"
+        },
+        {
+          "title": "Iran War Dominates Discussion At Doha Forum. Tehran's Foreign Minister Claims Country 'Defeated' U.S.",
+          "publisher": "International Business Times",
+          "url": "https://www.ibtimes.com/doha-forum-iran-us-hostilities-araghchi-3810558"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Fire from another American jet, said Iran, downed the fighter.",
+      "prose": "Iran's joint military command said air-defence data showed that the US F-16 lost near the Strait of Hormuz had been shot down by another US F-16; US Central Command said its pilot had ejected and been rescued.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Guardsmen declared they had seized an American drone in the waters.",
+      "prose": "The naval arm of Iran's Revolutionary Guards said it had seized an unmanned US vessel in the Strait of Hormuz during what it called an intelligence mission.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Iran claims it seized US unmanned vessel during mission in Strait of Hormuz",
+          "publisher": "Anadolu via Malay Mail",
+          "url": "https://www.malaymail.com/news/world/2026/12/05/iran-claims-it-seized-us-unmanned-vessel-during-mission-in-strait-of-hormuz/246084"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Burning, a truck in a tunnel at Ningde killed six and twenty.",
+      "prose": "A fire that began in a truck's tyre late on Friday in a tunnel on an expressway in Ningde, in China's Fujian province, killed 26 people, Chinese state media reported, and the driver was arrested.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Eight of the hostages seized at a mine in Pakistan perished.",
+      "prose": "Militants who stormed a camp at Barrick's Reko Diq copper and gold project in Pakistan's Balochistan province killed eight hostages, including an Australian and two South Africans, before security forces killed all seven attackers, officials said.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000"
+        },
+        {
+          "title": "Militants take hostages at Canadian miner Barrick's project in Pakistan",
+          "publisher": "Reuters via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Barrick of Canada said it had halted the work at the mine there.",
+      "prose": "Canadian miner Barrick said it had suspended all operations at Reko Diq and that four employees and four contractors were among the dead.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Buyers were queuing for hours for the tickets to trains of Malaysia.",
+      "prose": "Ticket sales for Malaysia's East Coast Rail Link opened to the public ahead of services starting on 12 December, and a surge of buyers put users in an online queue with waits of up to four hours, Bernama reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "ECRL ticket sales hit by online booking disruptions",
+          "publisher": "Bernama via The Star",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/05/ecrl-ticket-sales-hit-by-online-booking-disruptions"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Forty and four was the forecast for heat in the heart of Australia.",
+      "prose": "A heatwave intensified across Australia's interior, with highs of 44C forecast for Saturday at places including Birdsville, Oodnadatta and Timber Creek, ABC meteorologist Tom Saunders reported.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "Heatwave intensifies over Australia with southeast facing second burst of hot winds",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-05/heatwave-weather-intensifies-across-australia/107463152"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Gambians voted, with Barrow, the president, seeking a third term.",
+      "prose": "Gambians voted in a presidential election in which President Adama Barrow sought a third five-year term against six challengers, with results expected on Sunday.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Thirty at least in Nigeria's villages died, said a youth group.",
+      "prose": "A local youth association said at least 30 people were killed in attacks on villages in the Barkin Ladi area of Nigeria's Plateau State on Thursday and Friday; state authorities confirmed the attacks but gave no toll.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Drone strikes in western Kordofan killed five and thirty civilians.",
+      "prose": "Local officials in Sudan's West Kordofan state said two drone strikes on Friday, which they blamed on the Sudanese army, killed at least 35 civilians, among them women and children.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Drone strikes kill 35 civilians in West Kordofan",
+          "publisher": "Radio Tamazuj",
+          "url": "https://www.radiotamazuj.org/en/news/article/drone-strikes-kill-35-civilians-in-west-kordofan"
+        },
+        {
+          "title": "Over 30 Civilians Killed in West Kordofan Drone Strikes",
+          "publisher": "Darfur24",
+          "url": "https://darfur24.com/en/2026/12/05/over-30-civilians-killed-in-west-kordofan-drone-strikes/"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Chanting from both of the sides interrupted the Mass at Guanare.",
+      "prose": "A Mass in Guanare for Venezuela's patron saint, Our Lady of Coromoto, was interrupted by chants from supporters of the government and of the opposition, AP reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Mass for Venezuela's patron saint interrupted by political chants as bishop calls for elections",
+          "publisher": "Associated Press via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/mass-venezuela-patron-saint-interrupted-190238787.html"
+        },
+        {
+          "title": "Venezuela government supporters attack Machado convoy",
+          "publisher": "AFP via RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1206/1601845-venezuela-macado-attack/"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Prayers for the prisoners' freedom and fair elections were offered.",
+      "prose": "Bishop Owaldo Araque of Guanare prayed at the Mass for the release of political prisoners and for free and fair elections.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Mass for Venezuela's patron saint interrupted by political chants as bishop calls for elections",
+          "publisher": "Associated Press via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/mass-venezuela-patron-saint-interrupted-190238787.html"
+        },
+        {
+          "title": "Venezuela government supporters attack Machado convoy",
+          "publisher": "AFP via RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1206/1601845-venezuela-macado-attack/"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Stones struck Machado's convoy, but none were hurt, said the union.",
+      "prose": "Pro-government protesters threw stones at the convoy of opposition leader María Corina Machado on her pilgrimage to Guanare, but no one was hurt, a press workers' union said, AFP reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Venezuela government supporters attack Machado convoy",
+          "publisher": "AFP via RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1206/1601845-venezuela-macado-attack/"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Hasan, the gunman of Fort Hood, was put to death by the soldiers.",
+      "prose": "The US Army executed former Major Nidal Hasan by firing squad at Fort Hood, Texas, for the 2009 shooting there that killed 13 people, the first execution of a US service member in decades.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Fort Hood shooter Nidal Hasan dies by firing squad; 1st service member to be executed in decades",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Carney was named for the Charlemagne prize, to be given in Aachen.",
+      "prose": "The Charlemagne Prize board said Canadian Prime Minister Mark Carney would receive the 2027 prize for deepening Canada's partnership with Europe, to be presented in Aachen on 6 May.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Canadian Prime Minister Carney to receive 2027 Charlemagne Prize",
+          "publisher": "dpa via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/canadian-prime-minister-carney-receive-140326057.html"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Five of the titles were won by the hosts at the Grand Slam of judo.",
+      "prose": "Japan won five gold medals on the first day of the Tokyo judo Grand Slam, Euronews reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Japan Leads the Way on Day One of the Tokyo Grand Slam",
+          "publisher": "Euronews via Yahoo Sports",
+          "url": "https://sports.yahoo.com/olympics/articles/japan-leads-way-day-one-150020440.html"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Cruz Azul beat Toluca by two and advanced to the final.",
+      "prose": "Cruz Azul beat Toluca 2-0 in Mexico City to win their Liga MX Apertura semifinal 3-2 on aggregate and reach the final.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Cruz Azul elimina a Toluca y va por el bicampeonato",
+          "publisher": "ESPN Deportes",
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607229/cruz-azul-toluca-resultado-semifinal-apertura-2026"
+        }
+      ]
+    }
+  ]
+}
