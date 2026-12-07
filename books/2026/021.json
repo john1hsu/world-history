@@ -1,0 +1,360 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 21,
+  "date": "2026-12-06",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Eisenkot said that his government now would be put to the Knesset.",
+      "prose": "Israeli opposition leader Gadi Eisenkot told President Isaac Herzog late on Sunday, shortly before his midnight deadline, that he would bring a new government before the Knesset for approval.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Israeli opposition leader Eisenkot says he's formed new government",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/israeli-opposition-leader-gadi-eisenkot-formed-new-government-138700480"
+        },
+        {
+          "title": "Eisenkot declares he secured majority to form new government, oust Netanyahu as PM",
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Talks with the Orthodox parties had not yet been brought to conclusion.",
+      "prose": "Eisenkot said negotiations with the ultra-Orthodox parties had not yet borne fruit, with no coalition deal reached with United Torah Judaism, the Jerusalem Post reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Eisenkot declares he secured majority to form new government, oust Netanyahu as PM",
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Six, two children among them, were killed in an air raid on Gaza.",
+      "prose": "An Israeli air raid on an apartment in Gaza City's Daraj neighbourhood at dawn on Sunday killed six Palestinians, including two children, and wounded nine, according to al-Shifa Hospital.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Israel kills fifth Hamas commander, highlighting Gaza's 'ceasefire trap'",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Israel said that its strike had slain Sabih, the commander.",
+      "prose": "Israel's military and the Shin Bet said the strike killed Nafez Sabih, the head of Hamas's armed wing, the Qassam Brigades, and a senior Hamas official confirmed his death.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/"
+        },
+        {
+          "title": "Israel kills fifth Hamas commander, highlighting Gaza's 'ceasefire trap'",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Katz said that Israel held some seventy parts in the hundred.",
+      "prose": "Israel Katz said on Sunday that Israeli forces held about 70 percent of the Gaza Strip as a security zone, Al Jazeera reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Israel kills fifth Hamas commander, highlighting Gaza's 'ceasefire trap'",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Houthis struck at Riyadh with a drone, and a tower was damaged.",
+      "prose": "A Houthi drone struck Al Faisaliah Tower in Riyadh on Sunday evening, Saudi officials said, and the Houthis' military spokesman claimed the attack.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Houthis strike Saudi skyscraper, Red Sea power plant",
+          "publisher": "AFP via The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261207/houthis-strike-saudi-skyscraper-red-sea-power-plant"
+        },
+        {
+          "title": "Houthi drone strike targets office tower in Riyadh, Civil Defense says",
+          "publisher": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-strike-targets-office-tower-in-riyadh-civil-defense-says-3015404"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Damage was limited, nobody hurt, said the Saudi officials.",
+      "prose": "Saudi Arabia's Civil Defense said the strike on the office tower caused limited material damage and no injuries.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Houthi drone strike targets office tower in Riyadh, Civil Defense says",
+          "publisher": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-strike-targets-office-tower-in-riyadh-civil-defense-says-3015404"
+        },
+        {
+          "title": "Houthis strike Saudi skyscraper, Red Sea power plant",
+          "publisher": "AFP via The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261207/houthis-strike-saudi-skyscraper-red-sea-power-plant"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Saudi strikes at Hodeida killed three, reported the Houthis.",
+      "prose": "Houthi media said Saudi strikes on telecommunications infrastructure in Hodeida killed three people on Sunday, according to AFP.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Houthis strike Saudi skyscraper, Red Sea power plant",
+          "publisher": "AFP via The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261207/houthis-strike-saudi-skyscraper-red-sea-power-plant"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Five were killed and the wounded were forty across Zaporizhzhia.",
+      "prose": "Russian strikes on Ukraine's Zaporizhzhia region killed five people and injured 40 over the past day, authorities said on Sunday.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+        },
+        {
+          "title": "Russia bombed Zaporizhzhia twice in a day and hit a hotel housing a children's football team in Ivano-Frankivsk",
+          "publisher": "Euromaidan Press",
+          "url": "https://euromaidanpress.com/2026/12/06/russia-bombed-zaporizhzhia-twice-in-a-day-and-hit-a-hotel-housing-a-childrens-football-team-in-ivano-frankivsk/"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Twenty and four in the city, with four of them children, were wounded.",
+      "prose": "Ukraine's State Emergency Service said 24 people, including four children, were injured in overnight strikes on the city of Zaporizhzhia.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Britain received Zelenskyy for talks and a summit in London.",
+      "prose": "Ukrainian President Volodymyr Zelenskyy arrived in the United Kingdom on Sunday for talks on air defence and a London summit on Crimea.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russia 'hates' the UK and will target its financial sector, Zelenskyy warns",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/russia-hates-the-uk-and-will-target-its-financial-sector-zelenskyy-warns"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Then on the Monday Zelenskyy was due to be meeting with Burnham.",
+      "prose": "Zelenskyy was due to meet British Prime Minister Andy Burnham on Monday, Euronews reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russia 'hates' the UK and will target its financial sector, Zelenskyy warns",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/russia-hates-the-uk-and-will-target-its-financial-sector-zelenskyy-warns"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Jansa's reforms were put to Slovenia's voters by ballot.",
+      "prose": "Slovenians voted on Sunday in a referendum on a sweeping law of economic reforms backed by Prime Minister Janez Jansa, which unions and opposition parties said favoured the wealthy.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Slovenia votes on sweeping economic reforms critics say favor the wealthy",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/slovenia-votes-sweeping-economic-reforms-critics-favor-wealthy-138700777"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Barrow was chosen again by the Gambians, taking a third term.",
+      "prose": "Gambian President Adama Barrow won a third term with about 39 percent of the vote, according to provisional results announced on Sunday by the electoral commission.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "The Gambia's incumbent Barrow re-elected for third presidential term",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+        },
+        {
+          "title": "Gambia's Barrow wins election for third term, provisional results show",
+          "publisher": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-06-gambias-barrow-wins-election-for-third-term-provisional-results-show/"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Darboe, his rival, had thirty and four in the hundred, they counted.",
+      "prose": "His main rival, former vice president Ousainou Darboe of the United Democratic Party, received about 34 percent, the Independent Electoral Commission said.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Gambia's Barrow wins election for third term, provisional results show",
+          "publisher": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-06-gambias-barrow-wins-election-for-third-term-provisional-results-show/"
+        },
+        {
+          "title": "The Gambia's incumbent Barrow re-elected for third presidential term",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Fighting returned to Baidoa, and eight were hurt, said a doctor.",
+      "prose": "Fighting flared again on Sunday in Somalia's Baidoa between South West state forces and fighters loyal to former state president Abdiaziz Laftagareen, wounding at least eight people, a hospital official said.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Fighting for control of Somalia's Baidoa city flares again and wounds 8 people",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/fighting-control-somalias-baidoa-city-flares-wounds-8-138700671"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Philippines lodged a protest at China's cannon of water.",
+      "prose": "The Philippines filed a diplomatic protest on Sunday after China's coast guard used a water cannon against the Philippine coast guard ship BRP Teresa Magbanua off Ilocos Norte, and the United States said it backed Manila.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/us-philippines-condemn-chinas-water-cannon-manila-coast-138711861"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Battery maker LG reported a cyber intrusion.",
+      "prose": "South Korean battery maker LG Energy Solution said it had detected an external cyberattack early on Sunday and took systems offline, the Associated Press reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "South Korean battery maker LG Energy Solution shuts down global production",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/south-korean-battery-maker-lg-energy-solution-shuts-138714283"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "In Siloam Springs, a tornado had battered the city.",
+      "prose": "A tornado that the National Weather Service said was consistent with an EF3 struck Siloam Springs, Arkansas, early on Sunday, destroying or damaging more than 200 buildings.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/US/wireStory/tornado-injures-25-arkansas-dangerous-storm-system-pushes-138701635"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Twenty and five at the least were hurt, though nobody perished.",
+      "prose": "Police said 25 to 30 people were taken for treatment in Siloam Springs and that no one was killed.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/US/wireStory/tornado-injures-25-arkansas-dangerous-storm-system-pushes-138701635"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "In the Caribbean two died when the Americans struck them.",
+      "prose": "US Southern Command said on Sunday that its forces had struck a boat it accused of drug smuggling in the Caribbean, killing two people, without giving evidence that the vessel carried drugs, the Associated Press reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/US/wireStory/us-military-kills-2-strike-alleged-drug-boat-138709461"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Niemann of Chile was champion after a playoff in Melbourne.",
+      "prose": "Chile's Joaquin Niemann won golf's Australian Open at Kingston Heath in Melbourne on Sunday, beating Japan's Ryo Hisatsune on the first playoff hole.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "Joaquin Niemann wins Australian Open after play-off against Ryo Hisatsune at Kingston Heath",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-06/australian-open-golf-joaquin-niemann-ryo-hisatsune-play-off/107466952"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Abu Dhabi was won by Verstappen late in the Grand Prix.",
+      "prose": "Max Verstappen won the season-ending Abu Dhabi Grand Prix after passing Oscar Piastri on the penultimate lap, with Kimi Antonelli, the 2026 world champion, third.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Motor racing-Verstappen passes Piastri on penultimate lap to win in Abu Dhabi",
+          "publisher": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/sport/motorsport/2026/12/06/motor-racing-verstappen-passes-piastri-on-penultimate-lap-to-win-in-abu-dhabi"
+        },
+        {
+          "title": "F1 live Abu Dhabi Grand Prix: Oscar Piastri starts fifth, Isack Hadjar on pole, F1 standings",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-06/f1-live-abu-dhabi-grand-prix-oscar-piastri/106998772"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Six was the count of his wins at Abu Dhabi, a record.",
+      "prose": "The win was a record sixth for Verstappen at the Yas Marina circuit, Reuters reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Motor racing-Verstappen passes Piastri on penultimate lap to win in Abu Dhabi",
+          "publisher": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/sport/motorsport/2026/12/06/motor-racing-verstappen-passes-piastri-on-penultimate-lap-to-win-in-abu-dhabi"
+        }
+      ]
+    }
+  ]
+}
