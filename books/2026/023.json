@@ -1,0 +1,393 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 23,
+  "date": "2026-12-08",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Siegmund was sworn in as far-right leader of Saxony-Anhalt.",
+      "prose": "Ulrich Siegmund of the far-right Alternative for Germany was elected and sworn in as premier of Saxony-Anhalt with 44 votes in the 83-seat state parliament, the first far-right head of a German state since the Second World War, Reuters and the Jewish Telegraphic Agency reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Far-right politician elected premier of German state, for first time since WW2",
+          "publisher": "Reuters via RTÉ",
+          "url": "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/"
+        },
+        {
+          "title": "Far-right AfD leader sworn in as premier of Germany's Saxony-Anhalt",
+          "publisher": "Jewish Telegraphic Agency",
+          "url": "https://www.jta.org/2026/12/08/global/far-right-afd-leader-sworn-in-as-premier-of-germanys-saxony-anhalt"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Merz saw a turning point, while in Magdeburg thousands protested.",
+      "prose": "Chancellor Friedrich Merz called Siegmund's election a historic turning point, while thousands of people protested in Magdeburg, Reuters reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Far-right politician elected premier of German state, for first time since WW2",
+          "publisher": "Reuters via RTÉ",
+          "url": "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Three were killed on the outskirts of Vinnytsia, struck by the Russians.",
+      "prose": "A Russian strike on the outskirts of Vinnytsia killed three people and injured 13 on 8 December, according to local authorities cited by the Kyiv Independent.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russian attacks kill 4, injure 41 across Ukraine over past day, as Chernivtsi Oblast on Romanian, Moldovan borders targeted",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "France's government forced through the social security budget.",
+      "prose": "French Prime Minister Sébastien Lecornu invoked Article 49.3 of the constitution to push the 2027 social security budget bill through the National Assembly without a vote, and left-wing groups said they would table no-confidence motions, Reuters and Xinhua reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "French PM forces social security bill through parliament",
+          "publisher": "Reuters via SRN News",
+          "url": "https://srnnews.com/french-pm-forces-social-security-bill-through-parliament/"
+        },
+        {
+          "title": "French PM invokes constitutional power to push through social security budget",
+          "publisher": "Xinhua",
+          "url": "https://english.news.cn/20261209/492c710b82064406871a37a7a64f621e/c.html"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Netanyahu asked his supporters to protest on Wednesday.",
+      "prose": "Caretaker Prime Minister Benjamin Netanyahu urged his supporters to join a protest outside the Knesset on Wednesday against the government formed by Gadi Eisenkot, Al Jazeera reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Netanyahu pledges to lead protest against Eisenkot 'government of disaster'",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Government offices were to close in Iran as the flu spread.",
+      "prose": "Iranian government spokeswoman Fatemeh Mohajerani announced that government offices would close on Wednesday to curb an influenza outbreak and conserve energy, Xinhua reported, citing IRNA.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Iran to close gov't offices Wednesday to curb flu outbreak, conserve energy",
+          "publisher": "Xinhua",
+          "url": "https://english.news.cn/20261208/8377219f7b704a16a1faf8e4be388ca8/c.html"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Two years on, in Homs, minorities said that attacks had not ended.",
+      "prose": "On the second anniversary of the fall of Bashar al-Assad, members of minority communities in Homs told Euronews that attacks were continuing, and the Syrian Observatory for Human Rights said it had documented 500 identity-motivated killings in the province over 18 months.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Two years after al-Assad's fall, Syrian minorities in Homs say attacks continue",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/two-years-after-al-assads-fall-syrian-minorities-in-homs-say-attacks-continue"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Signed by Tinubu, a law lets the states each form a police force.",
+      "prose": "President Bola Tinubu signed a constitutional amendment allowing Nigeria's states to establish their own police services after all 36 state assemblies ratified it, Premium Times and the News Agency of Nigeria reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Tinubu signs constitutional amendment paving way for state police",
+          "publisher": "Premium Times",
+          "url": "https://www.premiumtimesng.com/news/headlines/931084-tinubu-signs-constitutional-amendment-paving-way-for-state-police.html"
+        },
+        {
+          "title": "Tinubu signs State Police bill into law",
+          "publisher": "News Agency of Nigeria",
+          "url": "https://nannews.ng/tinubu-signs-state-police-bill-into-law/"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Kenya's High Court struck down a health deal agreed with the White House.",
+      "prose": "Kenya's High Court nullified a $2.45 billion health agreement with the Trump administration, ruling that public participation had been inadequate and that its data-sharing terms breached the constitution, and Health Minister Aden Duale said the government would appeal, the Associated Press reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Kenyan court nullifies $2.5B 'America First' health deal with Trump administration",
+          "publisher": "Associated Press via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/health/kenyan-court-nullifies-2-5b-america-first-health-deal-with-trump-administration"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Neves was sworn for a second term as the leader in Praia.",
+      "prose": "José Maria Neves was sworn in for a second five-year term as president of Cabo Verde at the National Assembly in Praia, Xinhua reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Neves sworn in for second term as president of Cabo Verde",
+          "publisher": "Xinhua via Ghana Eye Report",
+          "url": "https://www.ghanaeyereport.com/neves-sworn-in-for-second-term-as-president-of-cabo-verde/"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Twenty were killed in Darfur when a drone struck a convoy of traders.",
+      "prose": "About 20 people were killed and four injured when a drone struck a commercial convoy on the Kutum-Mellit road in North Darfur, a medical source told Darfur24.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Drone Strikes Kill 23 Civilians in North, Central Darfur",
+          "publisher": "Darfur24",
+          "url": "https://darfur24.com/en/2026/12/08/drone-strikes-kill-23-civilians-in-north-central-darfur/"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Kallas vowed to engage with the nations turning to Moscow.",
+      "prose": "EU foreign policy chief Kaja Kallas, visiting Ivory Coast, said the bloc would keep engaging with Burkina Faso, Mali and Niger, Sahel states that have turned to Moscow, warning that otherwise others would fill the vacuum, AFP reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "EU vows to engage with Sahel bloc strengthening ties with Russia",
+          "publisher": "AFP via Africanews",
+          "url": "https://www.africanews.com/2026/12/08/eu-vows-to-engage-with-sahel-bloc-strengthening-ties-with-russia/"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Tusk met with Xi in Beijing, and their governments signed three agreements.",
+      "prose": "Polish Prime Minister Donald Tusk met Chinese President Xi Jinping in Beijing, where the two sides signed three agreements, and Xi said many differences between China and Europe were temporary, according to state broadcaster CCTV.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Tusk hails 'promising' talks with Chinese President Xi Jinping",
+          "publisher": "Euronews via Yahoo News",
+          "url": "https://sg.news.yahoo.com/tusk-hails-promising-talks-chinese-215234714.html"
+        },
+        {
+          "title": "Xi tells Polish PM that China-Europe differences are 'temporary'",
+          "publisher": "AFP via Yahoo News",
+          "url": "https://sg.news.yahoo.com/xi-tells-polish-pm-china-112802591.html"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Anwar met with Anutin and pledged to strengthen the border.",
+      "prose": "Malaysian Prime Minister Anwar Ibrahim and Thai Prime Minister Anutin Charnvirakul agreed in Bangkok to share more intelligence and step up joint border patrols, Bernama reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Malaysia, Thailand agree to bolster border security, rail links",
+          "publisher": "Bernama via The Star",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/08/malaysia-thailand-agree-to-bolster-border-security-rail-links"
+        },
+        {
+          "title": "PM Anwar: Malaysia and Thailand agree to step up border security, rail links",
+          "publisher": "Bernama via Malay Mail",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/pm-anwar-malaysia-and-thailand-agree-to-step-up-border-security-rail-links/246474"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Six technologies will face controls, as reported by Kyodo.",
+      "prose": "Japan will add six technologies, including cathode materials for electric-vehicle batteries and optical glass for chipmaking equipment, to those that companies must report before transferring abroad, from 30 January 2027, Kyodo News reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Japan to Tighten Export Controls on Dual-Use Technologies",
+          "publisher": "Kyodo via SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008883720"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Rates were held at the highest in years by Australia's Reserve Bank.",
+      "prose": "The Reserve Bank of Australia unanimously kept its cash rate at 4.85 percent, an 18-year high, ABC News reported.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "Cyber incident impacts Woolworths, Big W, Dan Murphy's and BWS (business live blog)",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Civicus lowered its ratings of freedom for Canada, Sweden.",
+      "prose": "The CIVICUS Monitor's annual report said protesters had been detained in at least 91 countries over the past year and downgraded 12 countries, moving Canada, Sweden, Samoa, Portugal, Jamaica and Trinidad and Tobago from open to narrowed civic space.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "Protesters detained in over 90 countries as people take to the streets over living costs, corruption and democracy",
+          "publisher": "CIVICUS Monitor",
+          "url": "https://monitor.civicus.org/press_release/2026/global-press-realease/"
+        },
+        {
+          "title": "Samoa, Australia, Solomon Islands, Fiji, Tonga and Vanuatu downgraded in global freedom report",
+          "publisher": "National Indigenous Times",
+          "url": "https://nit.com.au/08-12-2026/27925/samoa-australia-solomon-islands-fiji-tonga-and-vanuatu-downgraded-in-global-freedom-report"
+        },
+        {
+          "title": "T&T downgraded in global civic freedoms assessment",
+          "publisher": "CNC3",
+          "url": "https://www.cnc3.co.tt/tt-downgraded-in-global-civic-freedoms-assessment/"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Thousands protested in Ottawa, led by Indigenous leaders.",
+      "prose": "Thousands of people joined a First Nations-led day of action in Ottawa and other cities against Bill C-39, which would speed federal reviews of major projects, Al Jazeera and CTV News reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Protests hit Canada over bill to speed major projects",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects"
+        },
+        {
+          "title": "First Nations chiefs say Carney is taking autocratic approach to major projects push",
+          "publisher": "The Canadian Press via CTV News",
+          "url": "https://www.ctvnews.ca/politics/article/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill/"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Rainfall in Ecuador had killed forty-seven since August.",
+      "prose": "Rains linked to El Niño had killed 47 people and affected more than 180,000 in Ecuador since a red alert was declared on 29 August, according to the national risk management secretariat, Infobae and Centro TV reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "La emergencia por El Niño se agrava en Ecuador: las muertes casi se cuadruplicaron en menos de un mes",
+          "publisher": "Infobae",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/08/la-emergencia-por-el-nino-se-agrava-en-ecuador-las-muertes-casi-se-cuadruplicaron-en-menos-de-un-mes/"
+        },
+        {
+          "title": "Lluvias por El Niño dejan 47 fallecidos y más de 180.000 afectados en Ecuador",
+          "publisher": "Centro TV Ecuador",
+          "url": "https://centrotvecuador.com/2026/12/08/ecuador-fenomeno-el-nino-47-fallecidos-180000-afectados-alertas-diciembre-2026/"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "A chief was charged with diverting Nvidia servers to China.",
+      "prose": "The US Justice Department said the chief executive of a Chinese electronics company affiliated with the Singaporean firm Megaspeed had been charged with conspiring to divert about $2.5 billion of servers containing Nvidia technology to China, Euronews reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "CEO linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Markets on Wall Street rose, with the Nasdaq rebounding from losses.",
+      "prose": "US stocks rose, with the Nasdaq Composite up 0.84 percent after falling 1.5 percent on Monday and Microsoft up nearly 4 percent, ahead of the Federal Reserve's decision on Wednesday.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+        },
+        {
+          "title": "Stock Market News for Dec 8, 2026",
+          "publisher": "Zacks via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-8-132700991.html"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Lawmakers settled a bill for a Moon base and funding for NASA.",
+      "prose": "Senator Maria Cantwell announced a final bipartisan agreement between the Senate Commerce Committee and the House science committee on a NASA authorization bill that would provide $26 billion for fiscal 2027 and the first permanent base on the Moon.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "NASA Authorization Act of 2026 Ensures U.S. Will Remain Global Leader in Space Exploration",
+          "publisher": "U.S. Senate Committee on Commerce, Science, and Transportation",
+          "url": "https://commerce.senate.gov/press/dem/release/nasa-authorization-act-of-2026-ensures-u-s-will-remain-global-leader-in-space-exploration"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Airline profits would fall by more than a third, said the forecast.",
+      "prose": "The International Air Transport Association forecast that airlines' combined net profit would fall 36 percent to $13.9 billion in 2027 as their fuel bill reaches a record $438 billion, Euronews reported.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "Airline profits set to plunge despite passenger traffic rebound",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/airline-profits-set-to-plunge-despite-passenger-traffic-rebound"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Slavia Prague beat Bayern, scoring their five goals in Munich.",
+      "prose": "Slavia Prague beat Bayern Munich 5-3 in the Champions League in Munich, Bayern's first home defeat in the league or group stage since 2013, AFP and CBS Sports reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Slavia Prague stun Bayern Munich in Champions League",
+          "publisher": "AFP via SuperSport",
+          "url": "https://supersport.com/football/news/118a84fe-ddc0-40e1-a9c2-92b71e5ee179/slavia-prague-stun-bayern-munich-in-champions-league"
+        },
+        {
+          "title": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
+          "publisher": "CBS Sports",
+          "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "text": "Miller, the writer, had died at sixty-nine, said his family.",
+      "prose": "Comics writer and artist Frank Miller, creator of Batman: The Dark Knight Returns and Sin City, died on Sunday at the age of 69, his family said, CBS News and ABC News reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Frank Miller, comic book icon behind \"Batman: The Dark Knight Returns\" and \"Sin City,\" dies at 69",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/frank-miller-dies-comic-books-batman-dark-knight-returns-age-69/"
+        },
+        {
+          "title": "Frank Miller, comic writer of landmark Batman and Daredevil stories, dies at 69",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/GMA/Culture/frank-miller-comic-writer-landmark-batman-daredevil-stories/story?id=138757413"
+        }
+      ]
+    }
+  ]
+}
