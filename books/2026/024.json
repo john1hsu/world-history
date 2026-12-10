@@ -1,0 +1,306 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 24,
+  "date": "2026-12-09",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Voting as one, the Federal Reserve raised rates by a quarter.",
+      "prose": "The US Federal Reserve voted unanimously to raise its benchmark interest rate by a quarter point to a range of 4 to 4.25 percent, its second increase of 2026, Al Jazeera and the Associated Press reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "US Federal Reserve raises interest rates in final meeting of the year",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+        },
+        {
+          "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/US/wireStory/asian-stocks-climb-us-futures-fall-after-fed-138806687"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Canada's bank had lifted its interest rate on that Wednesday.",
+      "prose": "The Bank of Canada also raised its key interest rate on the same day, to 2.75 percent, Al Jazeera reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "US Federal Reserve raises interest rates in final meeting of the year",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Interest rates were held by Brazil's bank, as markets expected.",
+      "prose": "Brazil's central bank monetary policy committee unanimously kept the Selic benchmark rate at 13.75 percent, its second hold in a row, in line with the expectations of all 75 institutions polled by Projeções Broadcast, the Diário do Grande ABC reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "BC: Copom mantém Selic em 13,75% ao ano, como esperado pelo mercado",
+          "publisher": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/4373408/bc-copom-mantem-selic-em-13-75-ao-ano-como-esperado-pelo-mercado"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Funding to March was approved by the House, as a shutdown was looming.",
+      "prose": "The US House of Representatives voted 344 to 74 for a stopgap bill funding most of the government through March, with its prospects in the Senate unclear ahead of a Friday deadline, Al Jazeera reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "US House passes stopgap funding bill as government shutdown looms",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Aimed at Colombia's leader, he said, a drone killed a woman.",
+      "prose": "Colombian President Abelardo de la Espriella said a drone aimed at his helicopter and security detail crashed near a helipad in Pasto, killing one woman and critically injuring another, Al Jazeera reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "One killed in drone attack that Colombian president says targeted him",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Orikhiv fell, Gerasimov claimed, but Kyiv denied it.",
+      "prose": "Russia's chief of general staff, Valery Gerasimov, told President Vladimir Putin that Russian forces had captured Orikhiv in Zaporizhzhia region, a claim Ukraine's General Staff and regional officials rejected, the Kyiv Independent reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Putin declared that the Russian army would take Zaporizhzhia.",
+      "prose": "At a televised meeting in Moscow, Putin pledged that Russia would take all of Zaporizhzhia region in time, with Donetsk a priority, ahead of talks between Ukrainian, US and European officials, Al Jazeera reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Putin pledges to take Donetsk, Zaporizhia before US-Europe-Ukraine talks",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Rubio called Zelenskyy ungrateful for faulting the guest list.",
+      "prose": "US Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy ungrateful for criticising the decision not to invite him to the G20 summit in Miami, the Kyiv Independent reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Rubio calls Zelensky 'ungrateful' for questioning Trump's G20 snub",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Israel's parliament scrapped a law on appointing its judges.",
+      "prose": "Israel's Knesset voted 65 to 44 to repeal a 2025 law that had increased political influence over the Judicial Selection Committee, the first major step by Gadi Eisenkot's bloc to reverse the outgoing government's legislation, Al Jazeera and the Times of Israel reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Netanyahu turns to the streets as his grip on power fades",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades"
+        },
+        {
+          "title": "Dec. 9: Yashar's Peretz, UTJ's Stark said planning to oppose, but Eisenkot still has votes to form government",
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-09-2026/"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Hezbollah's followers blocked the roads in Beirut and beyond it.",
+      "prose": "Supporters of Hezbollah had blocked roads in Beirut and highways for more than a week after Lebanon's cabinet referred a seized Hezbollah weapons shipment to the Judicial Council, and Prime Minister Nawaf Salam said 115 security personnel had been wounded, the Associated Press reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Tedros called on the Council to ask for a truce in the Congo.",
+      "prose": "WHO Director-General Tedros Adhanom Ghebreyesus asked the UN Security Council to demand truces of at least six months in eastern Congo, saying insecurity was the greatest obstacle to controlling an Ebola outbreak with more than 12,700 confirmed cases and over 6,300 deaths, the Associated Press reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/US/wireStory/health-chief-urges-demand-truce-tackle-ebola-epidemic-138798437"
+        },
+        {
+          "title": "WHO Director-General's remarks at United Nations Security Council briefing on Ebola in the Democratic Republic of the Congo – 9 December 2026",
+          "publisher": "World Health Organization",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Weapons embargo nationwide for Sudan, urged the rights chief.",
+      "prose": "UN human rights chief Volker Türk, in his annual review ahead of Human Rights Day, called for a country-wide arms embargo on Sudan, noting that drone strikes caused three quarters of the civilian deaths his office documented in the first quarter of 2026, UN News reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Sudan: UN Rights Chief Warns of Worsening Conflicts, Shrinking Freedoms",
+          "publisher": "UN News via allAfrica",
+          "url": "https://allafrica.com/stories/202612100019.html"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Ramaphosa declared he would not resign from his office.",
+      "prose": "South African President Cyril Ramaphosa told the National Assembly he would not accede to an MK Party lawmaker's call to resign and said the government of national unity remained intact, Eyewitness News reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Ramaphosa rejects calls to resign, insists GNU remains intact",
+          "publisher": "Eyewitness News",
+          "url": "https://www.ewn.co.za/2026/12/09/ramaphosa-rejects-calls-to-resign-insists-gnu-remains-intact"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Several short-range missiles were launched from Pyongyang to the East Sea.",
+      "prose": "North Korea fired multiple short-range ballistic missiles from the Pyongyang area toward the East Sea, South Korea's Joint Chiefs of Staff said, its first public ballistic launches in about 40 days, according to Al Jazeera and the Associated Press.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "North Korea fires multiple short-range ballistic missiles",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea"
+        },
+        {
+          "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
+          "publisher": "Associated Press via ABC News",
+          "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Nipah had killed five in Telangana, Reuters reported.",
+      "prose": "A fifth person died in a Nipah virus outbreak in two districts of India's Telangana state, the state's first, with hundreds in quarantine or isolation, Reuters reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Nipah virus death toll in southern India rises to 5, states step up surveillance",
+          "publisher": "Reuters via WTVB",
+          "url": "https://wtvbam.com/2026/12/09/nipah-virus-death-toll-in-southern-india-rises-to-5-states-step-up-surveillance/"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Lerma, the photographer, spoke at the trial of Duterte.",
+      "prose": "Photojournalist Raffy Lerma, the prosecution's fourth witness, testified on the eighth day of former Philippine President Rodrigo Duterte's trial at the International Criminal Court that he documented about 100 killings in the first six months of the 2016 anti-drug campaign, the Inquirer reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "LIVE UPDATES: Rodrigo Duterte on ICC Trial | Dec. 9, 2026",
+          "publisher": "INQUIRER.net",
+          "url": "https://www.inquirer.net/498525/live-updates-rodrigo-duterte-on-icc-trial-dec-9-2026/"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "TikTok was fined in Australia, accused of withholding its papers.",
+      "prose": "Australia's eSafety Commissioner issued TikTok a $364,000 fine for allegedly failing to provide documents, the first infringement notice under the country's under-16 social media laws, ABC News reported.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "eSafety issues TikTok $364,000 fine for alleged failure to supply documents",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Doctors in Fiji denounced Nauru's demand for the testing.",
+      "prose": "The Fiji Medical Association condemned a Nauru public health order requiring Fijian travellers aged 13 and over to present or undergo HIV tests and called for it to be withdrawn, PACNEWS reported.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "Fiji Medical Association condemn Naoero's mandatory HIV testing of Fijian travellers",
+          "publisher": "PACNEWS via Islands Business",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-three-09-december-2026/"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Real Madrid won by four goals to two at Arsenal's home ground.",
+      "prose": "Real Madrid beat Arsenal 4-2 in the Champions League, with Kylian Mbappé scoring twice, to clinch a place in the round of 16, Yahoo Sports reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Champions League scores, results: Real Madrid clinches Round of 16 berth with win over Arsenal; Liverpool stunned by Porto",
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/live/champions-league-live-scores-updates-highlights-arsenal-vs-real-madrid-liverpool-vs-porto-190000904.html"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Liverpool lost two to one at Anfield, beaten by Porto.",
+      "prose": "Porto came from behind to beat Liverpool 2-1 in the Champions League, with goals from Pepe and Borja Sainz after Florian Wirtz had put Liverpool ahead, Yahoo Sports reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Champions League scores, results: Real Madrid clinches Round of 16 berth with win over Arsenal; Liverpool stunned by Porto",
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/live/champions-league-live-scores-updates-highlights-arsenal-vs-real-madrid-liverpool-vs-porto-190000904.html"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Dead at a hundred and one is Kolinka, survivor of Auschwitz.",
+      "prose": "French President Emmanuel Macron announced the death of Ginette Kolinka, 101, a survivor of Auschwitz-Birkenau, the Associated Press and Reuters reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Ginette Kolinka, France's most prominent survivor of Auschwitz, dies at 101",
+          "publisher": "Associated Press via The Times of Israel",
+          "url": "https://www.timesofisrael.com/ginette-kolinka-frances-most-prominent-survivor-of-auschwitz-dies-at-101/"
+        },
+        {
+          "title": "Ginette Kolinka, French survivor of Auschwitz-Birkenau, dies aged 101",
+          "publisher": "Reuters via The Irish Times",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/10/ginette-kolinka-french-survivor-of-auschwitz-birkenau-dies-aged-101/"
+        }
+      ]
+    }
+  ]
+}
