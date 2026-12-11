@@ -1,0 +1,345 @@
+{
+  "book": "Longfellow",
+  "year": 2026,
+  "chapter": 25,
+  "date": "2026-12-10",
+  "verses": [
+    {
+      "n": 1,
+      "text": "Eisenkot's government won by fifty-eight votes to fifty.",
+      "prose": "Israel's Knesset approved Gadi Eisenkot's government by 58 votes to 50, making him prime minister in place of Benjamin Netanyahu, who moved into opposition, Al Jazeera reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "text": "Four died in Gaza as buildings collapsed in the floods and the rain.",
+      "prose": "Four people, two women and two children, were killed and 14 injured as buildings collapsed in Gaza amid heavy rain and flooding, the Palestinian Civil Defence said, according to UN News.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168981"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "text": "Aid groups warned that the risk of a famine persisted in Yemen.",
+      "prose": "United Nations partners warned that the risk of famine persisted in Yemen's city of Taiz, where truck movements had fallen by 80 percent since early October, UN News reported.",
+      "region": "Middle East",
+      "sources": [
+        {
+          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168981"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "text": "Putin declined to say when the war in Ukraine would be over.",
+      "prose": "At his annual year-end news conference in Moscow, Russian President Vladimir Putin gave no timeline for ending the war in Ukraine, saying Russia would take all of Donetsk and decide its next steps afterwards.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Putin refuses to give timeline for end of Ukraine invasion",
+          "publisher": "Africanews",
+          "url": "https://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/"
+        },
+        {
+          "title": "Putin's year-end news conference: What are the key takeaways?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "text": "Russia would build up its troops in Kaliningrad, said Zelenskyy.",
+      "prose": "Ukrainian President Volodymyr Zelenskyy said, citing military intelligence, that Russia planned to form a new army of more than 40,000 troops in Kaliningrad Oblast, where about 3,000 are now stationed.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Russia plans to form new army of over 40,000 troops in Kaliningrad, Zelensky says",
+          "publisher": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "text": "Europe agreed to speed up the permits for moving its armies.",
+      "prose": "European Union governments and the European Parliament agreed new rules under which certain permits for moving military forces across the bloc will take no more than five days, Al Jazeera and AFP reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "EU states agree deal to fast-track military movement across Europe",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "text": "Yearly inflation was three point seven percent in November.",
+      "prose": "United States consumer prices rose 3.7 percent in November from a year earlier, the Labor Department reported, as inflation stayed high even though gasoline prices fell.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+          "publisher": "Associated Press via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/economy/inflation-stayed-high-last-month-even-as-gas-prices-eased-keeping-the-federal-reserve-on-alert"
+        },
+        {
+          "title": "Inflation stays elevated in November, Dow plunges 1,500 points",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "text": "Stocks fell, the Dow down by three point one percent at the closing.",
+      "prose": "Wall Street fell sharply after the inflation report, with the Dow Jones Industrial Average closing down 1,586.58 points, or 3.1 percent, and the S&P 500 down 2.9 percent.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "How major US stock indexes fared Thursday 12/10/2026",
+          "publisher": "Associated Press via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+        },
+        {
+          "title": "Inflation stays elevated in November, Dow plunges 1,500 points",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "text": "Rivals in Venezuela were due to meet in a fifth round.",
+      "prose": "Venezuela's government and members of the opposition were due to meet for a fifth round of US-backed talks, with no elections yet in sight, Al Jazeera reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "text": "Late in the day, Nigeria owned that its records had been breached.",
+      "prose": "Nigeria's government confirmed late on Thursday a large-scale breach of its migration database, which it said had occurred in 2025 during updates to its immigration system, the Associated Press reported.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "Nigerian authorities confirm large-scale data breach of world leaders' travel documents",
+          "publisher": "Associated Press via KRMG",
+          "url": "https://krmg.com/2026/12/11/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents/"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "text": "Rights groups pleaded with Europe to put rights first with the juntas.",
+      "prose": "Human Rights Watch, the International Federation for Human Rights and Observatoire KISAL urged the European Union to put human rights and accountability first in any dealings with the military governments of Burkina Faso, Mali and Niger.",
+      "region": "Africa",
+      "sources": [
+        {
+          "title": "EU urged to prioritise human rights in any dealings with Sahel bloc",
+          "publisher": "Africanews",
+          "url": "https://www.africanews.com/2026/12/10/eu-urged-to-prioritise-human-rights-in-any-dealings-with-sahel-bloc/"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "text": "Lawmakers in Seoul impeached Jo Hee-de, the head of the judges.",
+      "prose": "In an unprecedented move, South Korea's National Assembly voted 169 to 4 to impeach Chief Justice Jo Hee-de, while the opposition People Power Party boycotted the vote.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "South Korea Impeaches Chief Justice in Unprecedented Move",
+          "publisher": "TIME",
+          "url": "https://time.com/article/2026/12/11/south-korea-impeachment-chief-justice-jo-hee-de-martial-law/"
+        },
+        {
+          "title": "South Korea Impeaches Chief Justice Jo Hee-de in Historic 169-4 Vote, Triggering a 180-Day Clock",
+          "publisher": "Latin Times",
+          "url": "https://www.latintimes.com/south-korea-chief-justice-jo-hee-de-impeachment-602527"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "text": "Seoul said the North had launched more ballistic missiles on Thursday.",
+      "prose": "North Korea fired multiple short-range ballistic missiles from the Pyongyang area towards the East Sea for a second day, South Korea's military said.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "North Korea spends second day launching ballistic missiles",
+          "publisher": "Al Jazeera and Reuters",
+          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "text": "Go, the photographer, testified at the trial of Duterte.",
+      "prose": "Photojournalist Vincent Go, the fifth prosecution witness, testified about his photographs of the drug war at the International Criminal Court trial of former Philippine President Rodrigo Duterte, GMA News reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "ICYMI LIVE UPDATES: Rodrigo Duterte trial at ICC (Dec. 10, 2026)",
+          "publisher": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012183/live-updates-rodrigo-duterte-trial-at-icc-dec-10-2026/story/"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "text": "Hong Kong's base rate was raised a quarter, and lenders did likewise.",
+      "prose": "The Hong Kong Monetary Authority raised its base rate by a quarter of a percentage point to 4.50 percent, and HSBC and Standard Chartered raised their best lending rates, ABC News reported.",
+      "region": "Asia",
+      "sources": [
+        {
+          "title": "Banks, corporations called to briefing with ASD, several companies report hacks — as it happened",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "text": "Banks and insurers were called to an urgent meeting on hacking.",
+      "prose": "Australia's regulators APRA and ASIC called major banks, superannuation funds and insurers to an emergency briefing with the Australian Signals Directorate as a wave of cyber attacks hit Australian companies.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "Banks, super funds and insurers called to emergency briefing on cyber attacks",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "text": "Fiji's parliament will end on Christmas Eve, said Rabuka.",
+      "prose": "Fiji's Prime Minister Sitiveni Rabuka confirmed that Parliament would be dissolved on 24 December, with the election date yet to be set, the Fiji Sun reported via PACNEWS.",
+      "region": "Oceania",
+      "sources": [
+        {
+          "title": "Fiji PM confirms 24 December dissolution of Parliament",
+          "publisher": "Fiji Sun via PACNEWS (Islands Business)",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-one-10-december-2026/"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "text": "Global temperatures passed two degrees, a first, in November.",
+      "prose": "The EU's Copernicus Climate Change Service said November was the first month on record in which the global average temperature was more than 2C above pre-industrial levels.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "Global temperatures exceed 2 degrees for first time on record",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "text": "Human rights, warned Guterres, were facing deliberate onslaught.",
+      "prose": "On Human Rights Day, United Nations Secretary-General António Guterres said human rights across the globe were facing a deliberate and sustained assault.",
+      "region": "World",
+      "sources": [
+        {
+          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168981"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "text": "Pillay, at eighty-five, was given the Peace Prize in Oslo.",
+      "prose": "Navi Pillay, 85, the South African jurist and former United Nations human rights chief, received the Nobel Peace Prize at Oslo City Hall.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Nobel Peace laureate Navi Pillay receives prize in Oslo ceremony",
+          "publisher": "Africanews",
+          "url": "https://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/"
+        },
+        {
+          "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "text": "Pillay denounced the attacks on the criminal court as disgraceful.",
+      "prose": "In her Oslo speech, Pillay called attacks on the International Criminal Court by the United States and Russia disgraceful, Africanews reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Pix of the Day, 10th December 2026: Nobel Peace Prize winner Navi Pillay defends ICC",
+          "publisher": "Africanews",
+          "url": "https://www.africanews.com/2026/12/10/pix-of-the-day-10th-december-2026-nobel-peace-prize-winner-navi-pillay-defends-icc/"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "text": "Sweden's King Carl Gustaf presented the prizes in Stockholm.",
+      "prose": "King Carl XVI Gustaf presented the Nobel prizes in medicine, physics, chemistry, literature and economics at a ceremony in Stockholm, with the literature prize going to Anne Carson of Canada, TASS reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Nobel Prizes in medicine, literature, other categories handed out in Stockholm",
+          "publisher": "TASS",
+          "url": "https://tass.com/science/2233265"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "text": "Sunderland lost to Milan by three goals to nil in the evening.",
+      "prose": "In the Europa League, Milan beat Sunderland 3-0, with all three goals scored in the first half, UEFA reported.",
+      "region": "Europe",
+      "sources": [
+        {
+          "title": "Europa League Matchday 6 round-up: Milan outclass Sunderland, Benfica roar past OFI Crete",
+          "publisher": "UEFA",
+          "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-round-up-milan-outclass-sunderla/"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "text": "Dead at eighty-one is McLean, the American singer.",
+      "prose": "Don McLean, the American singer-songwriter known for \"American Pie\", died at 81 in a hospital in Palm Springs, California, his representative said, CBS News reported.",
+      "region": "Americas",
+      "sources": [
+        {
+          "title": "Don McLean, \"American Pie\" singer, dies at age 81",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/"
+        }
+      ]
+    }
+  ]
+}
